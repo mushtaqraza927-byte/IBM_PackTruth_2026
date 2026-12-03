@@ -1,0 +1,721 @@
+observation_id,observation_date,product_id,product_name,brand_name,category,subcategory,store_id,store_name,store_type,city,net_quantity,quantity_unit,mrp_inr,displayed_price_inr,selling_price_inr,promotion_flag
+OBS00001,2024-01-01,PRD001,Sunrise Refined Flour,Sunrise Mills,Pantry Staples,Flours,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,1000.0,g,48.62,42.48,42.48,False
+OBS00002,2024-02-01,PRD001,Sunrise Refined Flour,Sunrise Mills,Pantry Staples,Flours,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,1000.0,g,,,,False
+OBS00003,2024-03-01,PRD001,Sunrise Refined Flour,Sunrise Mills,Pantry Staples,Flours,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,1000.0,g,41.43,37.29,37.29,True
+OBS00004,2024-04-01,PRD001,Sunrise Refined Flour,Sunrise Mills,Pantry Staples,Flours,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,1000.0,g,,,,False
+OBS00005,2024-05-01,PRD001,Sunrise Refined Flour,Sunrise Mills,Pantry Staples,Flours,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,1000.0,g,48.25,43.2,43.2,False
+OBS00006,2024-06-01,PRD001,Sunrise Refined Flour,Sunrise Mills,Pantry Staples,Flours,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,1000.0,g,48.08,42.16,42.16,False
+OBS00007,2024-07-01,PRD001,Sunrise Refined Flour,Sunrise Mills,Pantry Staples,Flours,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,1000.0,g,48.78,43.26,43.26,False
+OBS00008,2024-08-01,PRD001,Sunrise Refined Flour,Sunrise Mills,Pantry Staples,Flours,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,1000.0,g,49.3,43.43,43.43,False
+OBS00009,2024-09-01,PRD001,Sunrise Refined Flour,Sunrise Mills,Pantry Staples,Flours,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,1000.0,g,46.78,42.08,42.08,False
+OBS00010,2024-10-01,PRD001,Sunrise Refined Flour,Sunrise Mills,Pantry Staples,Flours,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,794.14,g,47.18,42.48,42.48,False
+OBS00011,2024-11-01,PRD001,Sunrise Refined Flour,Sunrise Mills,Pantry Staples,Flours,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,794.14,g,47.07,42.46,42.46,False
+OBS00012,2024-12-01,PRD001,Sunrise Refined Flour,Sunrise Mills,Pantry Staples,Flours,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,794.14,g,48.97,43.26,43.26,False
+OBS00013,2025-01-01,PRD001,Sunrise Refined Flour,Sunrise Mills,Pantry Staples,Flours,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,794.14,g,47.75,42.96,42.96,False
+OBS00014,2025-02-01,PRD001,Sunrise Refined Flour,Sunrise Mills,Pantry Staples,Flours,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,794.14,g,48.25,42.06,42.06,False
+OBS00015,2025-03-01,PRD001,Sunrise Refined Flour,Sunrise Mills,Pantry Staples,Flours,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,794.14,g,49.85,43.51,43.51,False
+OBS00016,2025-04-01,PRD001,Sunrise Refined Flour,Sunrise Mills,Pantry Staples,Flours,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,794.14,g,47.63,42.79,42.79,False
+OBS00017,2025-05-01,PRD001,Sunrise Refined Flour,Sunrise Mills,Pantry Staples,Flours,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,794.14,g,49.45,43.01,43.01,False
+OBS00018,2025-06-01,PRD001,Sunrise Refined Flour,Sunrise Mills,Pantry Staples,Flours,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,794.14,g,48.51,42.88,42.88,False
+OBS00019,2024-01-01,PRD001,Sunrise Refined Flour,Sunrise Mills,Pantry Staples,Flours,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,1000.0,g,51.0,45.22,45.22,False
+OBS00020,2024-02-01,PRD001,Sunrise Refined Flour,Sunrise Mills,Pantry Staples,Flours,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,1000.0,g,52.6,46.24,46.24,False
+OBS00021,2024-03-01,PRD001,Sunrise Refined Flour,Sunrise Mills,Pantry Staples,Flours,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,1000.0,g,50.52,45.92,45.92,False
+OBS00022,2024-04-01,PRD001,Sunrise Refined Flour,Sunrise Mills,Pantry Staples,Flours,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,1000.0,g,51.58,45.84,45.84,False
+OBS00023,2024-05-01,PRD001,Sunrise Refined Flour,Sunrise Mills,Pantry Staples,Flours,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,1000.0,g,49.64,44.72,44.72,False
+OBS00024,2024-06-01,PRD001,Sunrise Refined Flour,Sunrise Mills,Pantry Staples,Flours,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,1000.0,g,51.8,45.2,45.2,False
+OBS00025,2024-07-01,PRD001,Sunrise Refined Flour,Sunrise Mills,Pantry Staples,Flours,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,1000.0,g,52.42,45.61,45.61,False
+OBS00026,2024-08-01,PRD001,Sunrise Refined Flour,Sunrise Mills,Pantry Staples,Flours,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,1000.0,g,50.77,45.99,45.99,False
+OBS00027,2024-09-01,PRD001,Sunrise Refined Flour,Sunrise Mills,Pantry Staples,Flours,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,1000.0,g,50.73,45.86,45.86,False
+OBS00028,2024-10-01,PRD001,Sunrise Refined Flour,Sunrise Mills,Pantry Staples,Flours,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,1000.0,g,51.68,45.72,45.72,False
+OBS00029,2024-11-01,PRD001,Sunrise Refined Flour,Sunrise Mills,Pantry Staples,Flours,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,1000.0,g,52.56,46.28,46.28,False
+OBS00030,2024-12-01,PRD001,Sunrise Refined Flour,Sunrise Mills,Pantry Staples,Flours,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,1000.0,g,50.8,45.25,45.25,False
+OBS00031,2025-01-01,PRD001,Sunrise Refined Flour,Sunrise Mills,Pantry Staples,Flours,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,1000.0,g,42.17,38.32,38.32,True
+OBS00032,2025-02-01,PRD001,Sunrise Refined Flour,Sunrise Mills,Pantry Staples,Flours,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,1000.0,g,,,,True
+OBS00033,2025-03-01,PRD001,Sunrise Refined Flour,Sunrise Mills,Pantry Staples,Flours,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,1000.0,g,51.65,45.46,45.46,False
+OBS00034,2025-04-01,PRD001,Sunrise Refined Flour,Sunrise Mills,Pantry Staples,Flours,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,1000.0,g,51.68,46.13,46.13,False
+OBS00035,2025-05-01,PRD001,Sunrise Refined Flour,Sunrise Mills,Pantry Staples,Flours,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,1000.0,g,51.1,44.7,44.7,False
+OBS00036,2025-06-01,PRD001,Sunrise Refined Flour,Sunrise Mills,Pantry Staples,Flours,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,1000.0,g,50.71,44.62,44.62,False
+OBS00037,2024-01-01,PRD001,Sunrise Refined Flour,Sunrise Mills,Pantry Staples,Flours,STR003,ValueZone Retail,Discount,Delhi,1000.0,g,48.2,43.33,43.33,False
+OBS00038,2024-02-01,PRD001,Sunrise Refined Flour,Sunrise Mills,Pantry Staples,Flours,STR003,ValueZone Retail,Discount,Delhi,1000.0,g,49.19,44.61,44.61,False
+OBS00039,2024-03-01,PRD001,Sunrise Refined Flour,Sunrise Mills,Pantry Staples,Flours,STR003,ValueZone Retail,Discount,Delhi,1000.0,g,51.12,44.75,44.75,False
+OBS00040,2024-04-01,PRD001,Sunrise Refined Flour,Sunrise Mills,Pantry Staples,Flours,STR003,ValueZone Retail,Discount,Delhi,1000.0,g,47.74,43.28,43.28,False
+OBS00041,2024-05-01,PRD001,Sunrise Refined Flour,Sunrise Mills,Pantry Staples,Flours,STR003,ValueZone Retail,Discount,Delhi,1000.0,g,49.02,43.66,43.66,False
+OBS00042,2024-06-01,PRD001,Sunrise Refined Flour,Sunrise Mills,Pantry Staples,Flours,STR003,ValueZone Retail,Discount,Delhi,1000.0,g,49.68,43.73,43.73,False
+OBS00043,2024-07-01,PRD001,Sunrise Refined Flour,Sunrise Mills,Pantry Staples,Flours,STR003,ValueZone Retail,Discount,Delhi,1000.0,g,48.76,43.26,43.26,False
+OBS00044,2024-08-01,PRD001,Sunrise Refined Flour,Sunrise Mills,Pantry Staples,Flours,STR003,ValueZone Retail,Discount,Delhi,1000.0,g,44.59,40.25,40.25,True
+OBS00045,2024-09-01,PRD001,Sunrise Refined Flour,Sunrise Mills,Pantry Staples,Flours,STR003,ValueZone Retail,Discount,Delhi,1000.0,g,50.65,44.68,44.68,False
+OBS00046,2024-10-01,PRD001,Sunrise Refined Flour,Sunrise Mills,Pantry Staples,Flours,STR003,ValueZone Retail,Discount,Delhi,812.93,g,48.86,43.2,43.2,False
+OBS00047,2024-11-01,PRD001,Sunrise Refined Flour,Sunrise Mills,Pantry Staples,Flours,STR003,ValueZone Retail,Discount,Delhi,812.93,g,48.55,43.73,43.73,False
+OBS00048,2024-12-01,PRD001,Sunrise Refined Flour,Sunrise Mills,Pantry Staples,Flours,STR003,ValueZone Retail,Discount,Delhi,812.93,g,49.34,44.25,44.25,False
+OBS00049,2025-01-01,PRD001,Sunrise Refined Flour,Sunrise Mills,Pantry Staples,Flours,STR003,ValueZone Retail,Discount,Delhi,812.93,g,50.07,43.55,43.55,False
+OBS00050,2025-02-01,PRD001,Sunrise Refined Flour,Sunrise Mills,Pantry Staples,Flours,STR003,ValueZone Retail,Discount,Delhi,812.93,g,44.6,38.98,38.98,True
+OBS00051,2025-03-01,PRD001,Sunrise Refined Flour,Sunrise Mills,Pantry Staples,Flours,STR003,ValueZone Retail,Discount,Delhi,812.93,g,50.55,44.53,44.53,False
+OBS00052,2025-04-01,PRD001,Sunrise Refined Flour,Sunrise Mills,Pantry Staples,Flours,STR003,ValueZone Retail,Discount,Delhi,,g,50.27,44.06,44.06,False
+OBS00053,2025-05-01,PRD001,Sunrise Refined Flour,Sunrise Mills,Pantry Staples,Flours,STR003,ValueZone Retail,Discount,Delhi,812.93,g,48.12,43.52,43.52,False
+OBS00054,2025-06-01,PRD001,Sunrise Refined Flour,Sunrise Mills,Pantry Staples,Flours,STR003,ValueZone Retail,Discount,Delhi,812.93,g,49.05,43.18,43.18,False
+OBS00055,2024-01-01,PRD001,Sunrise Refined Flour,Sunrise Mills,Pantry Staples,Flours,STR004,FreshChoice Store,Supermarket,Pune,1000.0,g,51.26,46.49,46.49,False
+OBS00056,2024-02-01,PRD001,Sunrise Refined Flour,Sunrise Mills,Pantry Staples,Flours,STR004,FreshChoice Store,Supermarket,Pune,1000.0,g,51.0,46.09,46.09,False
+OBS00057,2024-03-01,PRD001,Sunrise Refined Flour,Sunrise Mills,Pantry Staples,Flours,STR004,FreshChoice Store,Supermarket,Pune,1000.0,g,52.71,46.72,46.72,False
+OBS00058,2024-04-01,PRD001,Sunrise Refined Flour,Sunrise Mills,Pantry Staples,Flours,STR004,FreshChoice Store,Supermarket,Pune,1000.0,g,49.73,45.13,45.13,False
+OBS00059,2024-05-01,PRD001,Sunrise Refined Flour,Sunrise Mills,Pantry Staples,Flours,STR004,FreshChoice Store,Supermarket,Pune,1000.0,g,51.0,45.6,45.6,False
+OBS00060,2024-06-01,PRD001,Sunrise Refined Flour,Sunrise Mills,Pantry Staples,Flours,STR004,FreshChoice Store,Supermarket,Pune,1000.0,g,,,,False
+OBS00061,2024-07-01,PRD001,Sunrise Refined Flour,Sunrise Mills,Pantry Staples,Flours,STR004,FreshChoice Store,Supermarket,Pune,1000.0,g,52.81,46.18,46.18,False
+OBS00062,2024-08-01,PRD001,Sunrise Refined Flour,Sunrise Mills,Pantry Staples,Flours,STR004,FreshChoice Store,Supermarket,Pune,1000.0,g,51.76,46.71,46.71,False
+OBS00063,2024-09-01,PRD001,Sunrise Refined Flour,Sunrise Mills,Pantry Staples,Flours,STR004,FreshChoice Store,Supermarket,Pune,1000.0,g,53.18,46.39,46.39,False
+OBS00064,2024-10-01,PRD001,Sunrise Refined Flour,Sunrise Mills,Pantry Staples,Flours,STR004,FreshChoice Store,Supermarket,Pune,878.24,g,57.17,50.36,50.36,False
+OBS00065,2024-11-01,PRD001,Sunrise Refined Flour,Sunrise Mills,Pantry Staples,Flours,STR004,FreshChoice Store,Supermarket,Pune,878.24,g,49.91,44.66,44.66,True
+OBS00066,2024-12-01,PRD001,Sunrise Refined Flour,Sunrise Mills,Pantry Staples,Flours,STR004,FreshChoice Store,Supermarket,Pune,878.24,g,56.74,50.66,50.66,False
+OBS00067,2025-01-01,PRD001,Sunrise Refined Flour,Sunrise Mills,Pantry Staples,Flours,STR004,FreshChoice Store,Supermarket,Pune,878.24,g,52.14,45.98,45.98,True
+OBS00068,2025-02-01,PRD001,Sunrise Refined Flour,Sunrise Mills,Pantry Staples,Flours,STR004,FreshChoice Store,Supermarket,Pune,878.24,g,,,,False
+OBS00069,2025-03-01,PRD001,Sunrise Refined Flour,Sunrise Mills,Pantry Staples,Flours,STR004,FreshChoice Store,Supermarket,Pune,878.24,g,55.98,49.55,49.55,False
+OBS00070,2025-04-01,PRD001,Sunrise Refined Flour,Sunrise Mills,Pantry Staples,Flours,STR004,FreshChoice Store,Supermarket,Pune,878.24,g,54.97,49.71,49.71,False
+OBS00071,2025-05-01,PRD001,Sunrise Refined Flour,Sunrise Mills,Pantry Staples,Flours,STR004,FreshChoice Store,Supermarket,Pune,878.24,g,57.23,50.82,50.82,False
+OBS00072,2025-06-01,PRD001,Sunrise Refined Flour,Sunrise Mills,Pantry Staples,Flours,STR004,FreshChoice Store,Supermarket,Pune,878.24,g,56.2,50.64,50.64,False
+OBS00073,2024-01-01,PRD002,GoldenHarvest Basmati Rice,GoldenHarvest,Pantry Staples,Rice,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,5000.0,g,240.74,211.92,211.92,False
+OBS00074,2024-02-01,PRD002,GoldenHarvest Basmati Rice,GoldenHarvest,Pantry Staples,Rice,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,5000.0,g,232.83,208.86,208.86,False
+OBS00075,2024-03-01,PRD002,GoldenHarvest Basmati Rice,GoldenHarvest,Pantry Staples,Rice,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,5000.0,g,237.5,207.4,207.4,False
+OBS00076,2024-04-01,PRD002,GoldenHarvest Basmati Rice,GoldenHarvest,Pantry Staples,Rice,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,,g,235.7,211.51,211.51,False
+OBS00077,2024-05-01,PRD002,GoldenHarvest Basmati Rice,GoldenHarvest,Pantry Staples,Rice,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,5000.0,g,235.59,209.95,209.95,False
+OBS00078,2024-06-01,PRD002,GoldenHarvest Basmati Rice,GoldenHarvest,Pantry Staples,Rice,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,5000.0,g,230.71,208.13,208.13,False
+OBS00079,2024-07-01,PRD002,GoldenHarvest Basmati Rice,GoldenHarvest,Pantry Staples,Rice,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,5000.0,g,236.22,207.04,207.04,False
+OBS00080,2024-08-01,PRD002,GoldenHarvest Basmati Rice,GoldenHarvest,Pantry Staples,Rice,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,5000.0,g,234.18,212.65,212.65,False
+OBS00081,2024-09-01,PRD002,GoldenHarvest Basmati Rice,GoldenHarvest,Pantry Staples,Rice,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,5000.0,g,233.55,208.39,208.39,False
+OBS00082,2024-10-01,PRD002,GoldenHarvest Basmati Rice,GoldenHarvest,Pantry Staples,Rice,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,5000.0,g,235.38,211.63,211.63,False
+OBS00083,2024-11-01,PRD002,GoldenHarvest Basmati Rice,GoldenHarvest,Pantry Staples,Rice,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,5000.0,g,219.75,195.99,195.99,True
+OBS00084,2024-12-01,PRD002,GoldenHarvest Basmati Rice,GoldenHarvest,Pantry Staples,Rice,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,5000.0,g,231.18,207.81,207.81,False
+OBS00085,2025-01-01,PRD002,GoldenHarvest Basmati Rice,GoldenHarvest,Pantry Staples,Rice,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,5000.0,g,245.36,213.47,213.47,False
+OBS00086,2025-02-01,PRD002,GoldenHarvest Basmati Rice,GoldenHarvest,Pantry Staples,Rice,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,5000.0,g,240.08,211.34,211.34,False
+OBS00087,2025-03-01,PRD002,GoldenHarvest Basmati Rice,GoldenHarvest,Pantry Staples,Rice,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,5000.0,g,239.47,210.58,210.58,False
+OBS00088,2025-04-01,PRD002,GoldenHarvest Basmati Rice,GoldenHarvest,Pantry Staples,Rice,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,5000.0,g,239.41,210.33,210.33,False
+OBS00089,2025-05-01,PRD002,GoldenHarvest Basmati Rice,GoldenHarvest,Pantry Staples,Rice,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,5000.0,g,234.8,210.72,210.72,False
+OBS00090,2025-06-01,PRD002,GoldenHarvest Basmati Rice,GoldenHarvest,Pantry Staples,Rice,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,5000.0,g,231.89,208.62,208.62,False
+OBS00091,2024-01-01,PRD002,GoldenHarvest Basmati Rice,GoldenHarvest,Pantry Staples,Rice,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,5000.0,g,244.97,220.63,220.63,False
+OBS00092,2024-02-01,PRD002,GoldenHarvest Basmati Rice,GoldenHarvest,Pantry Staples,Rice,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,5000.0,g,255.79,223.82,223.82,False
+OBS00093,2024-03-01,PRD002,GoldenHarvest Basmati Rice,GoldenHarvest,Pantry Staples,Rice,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,5000.0,g,,,,False
+OBS00094,2024-04-01,PRD002,GoldenHarvest Basmati Rice,GoldenHarvest,Pantry Staples,Rice,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,5000.0,g,257.98,226.82,226.82,False
+OBS00095,2024-05-01,PRD002,GoldenHarvest Basmati Rice,GoldenHarvest,Pantry Staples,Rice,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,5000.0,g,252.35,224.96,224.96,False
+OBS00096,2024-06-01,PRD002,GoldenHarvest Basmati Rice,GoldenHarvest,Pantry Staples,Rice,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,5000.0,g,244.16,220.31,220.31,False
+OBS00097,2024-07-01,PRD002,GoldenHarvest Basmati Rice,GoldenHarvest,Pantry Staples,Rice,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,,g,251.09,224.25,224.25,False
+OBS00098,2024-08-01,PRD002,GoldenHarvest Basmati Rice,GoldenHarvest,Pantry Staples,Rice,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,5000.0,g,226.92,205.82,205.82,True
+OBS00099,2024-09-01,PRD002,GoldenHarvest Basmati Rice,GoldenHarvest,Pantry Staples,Rice,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,5000.0,g,250.04,223.46,223.46,False
+OBS00100,2024-10-01,PRD002,GoldenHarvest Basmati Rice,GoldenHarvest,Pantry Staples,Rice,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,4376.0,g,,,,False
+OBS00101,2024-11-01,PRD002,GoldenHarvest Basmati Rice,GoldenHarvest,Pantry Staples,Rice,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,4376.0,g,293.95,259.54,259.54,False
+OBS00102,2024-12-01,PRD002,GoldenHarvest Basmati Rice,GoldenHarvest,Pantry Staples,Rice,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,,g,284.7,257.04,257.04,False
+OBS00103,2025-01-01,PRD002,GoldenHarvest Basmati Rice,GoldenHarvest,Pantry Staples,Rice,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,4376.0,g,284.47,250.64,250.64,False
+OBS00104,2025-02-01,PRD002,GoldenHarvest Basmati Rice,GoldenHarvest,Pantry Staples,Rice,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,4376.0,g,284.35,257.16,257.16,False
+OBS00105,2025-03-01,PRD002,GoldenHarvest Basmati Rice,GoldenHarvest,Pantry Staples,Rice,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,,g,287.49,257.7,257.7,False
+OBS00106,2025-04-01,PRD002,GoldenHarvest Basmati Rice,GoldenHarvest,Pantry Staples,Rice,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,4376.0,g,282.85,256.25,256.25,False
+OBS00107,2025-05-01,PRD002,GoldenHarvest Basmati Rice,GoldenHarvest,Pantry Staples,Rice,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,4376.0,g,292.93,256.39,256.39,False
+OBS00108,2025-06-01,PRD002,GoldenHarvest Basmati Rice,GoldenHarvest,Pantry Staples,Rice,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,4376.0,g,285.45,255.47,255.47,False
+OBS00109,2024-01-01,PRD002,GoldenHarvest Basmati Rice,GoldenHarvest,Pantry Staples,Rice,STR003,ValueZone Retail,Discount,Delhi,5000.0,g,,,,False
+OBS00110,2024-02-01,PRD002,GoldenHarvest Basmati Rice,GoldenHarvest,Pantry Staples,Rice,STR003,ValueZone Retail,Discount,Delhi,5000.0,g,250.95,223.47,223.47,False
+OBS00111,2024-03-01,PRD002,GoldenHarvest Basmati Rice,GoldenHarvest,Pantry Staples,Rice,STR003,ValueZone Retail,Discount,Delhi,5000.0,g,249.28,220.45,220.45,False
+OBS00112,2024-04-01,PRD002,GoldenHarvest Basmati Rice,GoldenHarvest,Pantry Staples,Rice,STR003,ValueZone Retail,Discount,Delhi,5000.0,g,256.77,227.31,227.31,False
+OBS00113,2024-05-01,PRD002,GoldenHarvest Basmati Rice,GoldenHarvest,Pantry Staples,Rice,STR003,ValueZone Retail,Discount,Delhi,5000.0,g,249.16,221.96,221.96,False
+OBS00114,2024-06-01,PRD002,GoldenHarvest Basmati Rice,GoldenHarvest,Pantry Staples,Rice,STR003,ValueZone Retail,Discount,Delhi,5000.0,g,253.95,225.79,225.79,False
+OBS00115,2024-07-01,PRD002,GoldenHarvest Basmati Rice,GoldenHarvest,Pantry Staples,Rice,STR003,ValueZone Retail,Discount,Delhi,5000.0,g,247.29,221.99,221.99,False
+OBS00116,2024-08-01,PRD002,GoldenHarvest Basmati Rice,GoldenHarvest,Pantry Staples,Rice,STR003,ValueZone Retail,Discount,Delhi,5000.0,g,249.0,224.41,224.41,False
+OBS00117,2024-09-01,PRD002,GoldenHarvest Basmati Rice,GoldenHarvest,Pantry Staples,Rice,STR003,ValueZone Retail,Discount,Delhi,5000.0,g,248.63,221.24,221.24,False
+OBS00118,2024-10-01,PRD002,GoldenHarvest Basmati Rice,GoldenHarvest,Pantry Staples,Rice,STR003,ValueZone Retail,Discount,Delhi,5000.0,g,,,,False
+OBS00119,2024-11-01,PRD002,GoldenHarvest Basmati Rice,GoldenHarvest,Pantry Staples,Rice,STR003,ValueZone Retail,Discount,Delhi,5000.0,g,251.13,222.7,222.7,False
+OBS00120,2024-12-01,PRD002,GoldenHarvest Basmati Rice,GoldenHarvest,Pantry Staples,Rice,STR003,ValueZone Retail,Discount,Delhi,5000.0,g,249.41,222.16,222.16,False
+OBS00121,2025-01-01,PRD002,GoldenHarvest Basmati Rice,GoldenHarvest,Pantry Staples,Rice,STR003,ValueZone Retail,Discount,Delhi,5000.0,g,252.25,221.82,221.82,False
+OBS00122,2025-02-01,PRD002,GoldenHarvest Basmati Rice,GoldenHarvest,Pantry Staples,Rice,STR003,ValueZone Retail,Discount,Delhi,5000.0,g,253.49,227.59,227.59,False
+OBS00123,2025-03-01,PRD002,GoldenHarvest Basmati Rice,GoldenHarvest,Pantry Staples,Rice,STR003,ValueZone Retail,Discount,Delhi,5000.0,g,256.13,224.35,224.35,False
+OBS00124,2025-04-01,PRD002,GoldenHarvest Basmati Rice,GoldenHarvest,Pantry Staples,Rice,STR003,ValueZone Retail,Discount,Delhi,5000.0,g,245.31,221.73,221.73,False
+OBS00125,2025-05-01,PRD002,GoldenHarvest Basmati Rice,GoldenHarvest,Pantry Staples,Rice,STR003,ValueZone Retail,Discount,Delhi,5000.0,g,219.54,192.98,192.98,True
+OBS00126,2025-06-01,PRD002,GoldenHarvest Basmati Rice,GoldenHarvest,Pantry Staples,Rice,STR003,ValueZone Retail,Discount,Delhi,5000.0,g,221.91,193.26,193.26,True
+OBS00127,2024-01-01,PRD002,GoldenHarvest Basmati Rice,GoldenHarvest,Pantry Staples,Rice,STR004,FreshChoice Store,Supermarket,Pune,5000.0,g,259.67,229.5,229.5,False
+OBS00128,2024-02-01,PRD002,GoldenHarvest Basmati Rice,GoldenHarvest,Pantry Staples,Rice,STR004,FreshChoice Store,Supermarket,Pune,5000.0,g,259.37,225.6,225.6,False
+OBS00129,2024-03-01,PRD002,GoldenHarvest Basmati Rice,GoldenHarvest,Pantry Staples,Rice,STR004,FreshChoice Store,Supermarket,Pune,5000.0,g,251.37,226.2,226.2,False
+OBS00130,2024-04-01,PRD002,GoldenHarvest Basmati Rice,GoldenHarvest,Pantry Staples,Rice,STR004,FreshChoice Store,Supermarket,Pune,5000.0,g,264.28,229.91,229.91,False
+OBS00131,2024-05-01,PRD002,GoldenHarvest Basmati Rice,GoldenHarvest,Pantry Staples,Rice,STR004,FreshChoice Store,Supermarket,Pune,5000.0,g,261.51,227.92,227.92,False
+OBS00132,2024-06-01,PRD002,GoldenHarvest Basmati Rice,GoldenHarvest,Pantry Staples,Rice,STR004,FreshChoice Store,Supermarket,Pune,5000.0,g,251.69,227.02,227.02,False
+OBS00133,2024-07-01,PRD002,GoldenHarvest Basmati Rice,GoldenHarvest,Pantry Staples,Rice,STR004,FreshChoice Store,Supermarket,Pune,5000.0,g,224.65,202.1,202.1,True
+OBS00134,2024-08-01,PRD002,GoldenHarvest Basmati Rice,GoldenHarvest,Pantry Staples,Rice,STR004,FreshChoice Store,Supermarket,Pune,5000.0,g,265.46,231.6,231.6,False
+OBS00135,2024-09-01,PRD002,GoldenHarvest Basmati Rice,GoldenHarvest,Pantry Staples,Rice,STR004,FreshChoice Store,Supermarket,Pune,5000.0,g,260.52,232.35,232.35,False
+OBS00136,2024-10-01,PRD002,GoldenHarvest Basmati Rice,GoldenHarvest,Pantry Staples,Rice,STR004,FreshChoice Store,Supermarket,Pune,5000.0,g,293.3,264.64,264.64,False
+OBS00137,2024-11-01,PRD002,GoldenHarvest Basmati Rice,GoldenHarvest,Pantry Staples,Rice,STR004,FreshChoice Store,Supermarket,Pune,5000.0,g,288.8,261.07,261.07,False
+OBS00138,2024-12-01,PRD002,GoldenHarvest Basmati Rice,GoldenHarvest,Pantry Staples,Rice,STR004,FreshChoice Store,Supermarket,Pune,5000.0,g,298.13,265.08,265.08,False
+OBS00139,2025-01-01,PRD002,GoldenHarvest Basmati Rice,GoldenHarvest,Pantry Staples,Rice,STR004,FreshChoice Store,Supermarket,Pune,5000.0,g,255.21,231.05,231.05,True
+OBS00140,2025-02-01,PRD002,GoldenHarvest Basmati Rice,GoldenHarvest,Pantry Staples,Rice,STR004,FreshChoice Store,Supermarket,Pune,5000.0,g,308.14,267.95,267.95,False
+OBS00141,2025-03-01,PRD002,GoldenHarvest Basmati Rice,GoldenHarvest,Pantry Staples,Rice,STR004,FreshChoice Store,Supermarket,Pune,5000.0,g,297.63,264.9,264.9,False
+OBS00142,2025-04-01,PRD002,GoldenHarvest Basmati Rice,GoldenHarvest,Pantry Staples,Rice,STR004,FreshChoice Store,Supermarket,Pune,5000.0,g,299.55,264.68,264.68,False
+OBS00143,2025-05-01,PRD002,GoldenHarvest Basmati Rice,GoldenHarvest,Pantry Staples,Rice,STR004,FreshChoice Store,Supermarket,Pune,5000.0,g,298.12,263.0,263.0,False
+OBS00144,2025-06-01,PRD002,GoldenHarvest Basmati Rice,GoldenHarvest,Pantry Staples,Rice,STR004,FreshChoice Store,Supermarket,Pune,5000.0,g,306.15,266.85,266.85,False
+OBS00145,2024-01-01,PRD003,FreshFarm Whole Milk,FreshFarm,Dairy,Milk,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,500.0,ml,32.17,28.14,28.14,False
+OBS00146,2024-02-01,PRD003,FreshFarm Whole Milk,FreshFarm,Dairy,Milk,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,500.0,ml,30.57,27.15,27.15,True
+OBS00147,2024-03-01,PRD003,FreshFarm Whole Milk,FreshFarm,Dairy,Milk,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,500.0,ml,32.01,28.75,28.75,False
+OBS00148,2024-04-01,PRD003,FreshFarm Whole Milk,FreshFarm,Dairy,Milk,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,500.0,ml,31.05,28.19,28.19,False
+OBS00149,2024-05-01,PRD003,FreshFarm Whole Milk,FreshFarm,Dairy,Milk,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,500.0,ml,31.65,28.76,28.76,False
+OBS00150,2024-06-01,PRD003,FreshFarm Whole Milk,FreshFarm,Dairy,Milk,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,500.0,ml,32.71,28.5,28.5,False
+OBS00151,2024-07-01,PRD003,FreshFarm Whole Milk,FreshFarm,Dairy,Milk,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,500.0,ml,32.67,28.78,28.78,False
+OBS00152,2024-08-01,PRD003,FreshFarm Whole Milk,FreshFarm,Dairy,Milk,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,500.0,ml,31.57,28.51,28.51,False
+OBS00153,2024-09-01,PRD003,FreshFarm Whole Milk,FreshFarm,Dairy,Milk,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,500.0,ml,31.18,28.26,28.26,False
+OBS00154,2024-10-01,PRD003,FreshFarm Whole Milk,FreshFarm,Dairy,Milk,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,,ml,28.6,25.17,25.17,False
+OBS00155,2024-11-01,PRD003,FreshFarm Whole Milk,FreshFarm,Dairy,Milk,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,463.63,ml,28.82,25.67,25.67,False
+OBS00156,2024-12-01,PRD003,FreshFarm Whole Milk,FreshFarm,Dairy,Milk,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,463.63,ml,29.03,25.32,25.32,False
+OBS00157,2025-01-01,PRD003,FreshFarm Whole Milk,FreshFarm,Dairy,Milk,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,463.63,ml,29.38,25.71,25.71,False
+OBS00158,2025-02-01,PRD003,FreshFarm Whole Milk,FreshFarm,Dairy,Milk,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,463.63,ml,28.25,25.24,25.24,False
+OBS00159,2025-03-01,PRD003,FreshFarm Whole Milk,FreshFarm,Dairy,Milk,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,463.63,ml,29.66,25.83,25.83,False
+OBS00160,2025-04-01,PRD003,FreshFarm Whole Milk,FreshFarm,Dairy,Milk,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,463.63,ml,28.5,24.95,24.95,False
+OBS00161,2025-05-01,PRD003,FreshFarm Whole Milk,FreshFarm,Dairy,Milk,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,463.63,ml,,,,False
+OBS00162,2025-06-01,PRD003,FreshFarm Whole Milk,FreshFarm,Dairy,Milk,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,463.63,ml,28.62,25.71,25.71,False
+OBS00163,2024-01-01,PRD003,FreshFarm Whole Milk,FreshFarm,Dairy,Milk,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,500.0,ml,34.42,30.76,30.76,False
+OBS00164,2024-02-01,PRD003,FreshFarm Whole Milk,FreshFarm,Dairy,Milk,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,500.0,ml,33.44,30.35,30.35,False
+OBS00165,2024-03-01,PRD003,FreshFarm Whole Milk,FreshFarm,Dairy,Milk,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,500.0,ml,34.18,30.05,30.05,False
+OBS00166,2024-04-01,PRD003,FreshFarm Whole Milk,FreshFarm,Dairy,Milk,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,500.0,ml,34.22,30.5,30.5,False
+OBS00167,2024-05-01,PRD003,FreshFarm Whole Milk,FreshFarm,Dairy,Milk,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,500.0,ml,34.35,30.82,30.82,False
+OBS00168,2024-06-01,PRD003,FreshFarm Whole Milk,FreshFarm,Dairy,Milk,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,500.0,ml,34.67,30.43,30.43,False
+OBS00169,2024-07-01,PRD003,FreshFarm Whole Milk,FreshFarm,Dairy,Milk,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,500.0,ml,32.39,28.28,28.28,True
+OBS00170,2024-08-01,PRD003,FreshFarm Whole Milk,FreshFarm,Dairy,Milk,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,500.0,ml,33.17,30.14,30.14,False
+OBS00171,2024-09-01,PRD003,FreshFarm Whole Milk,FreshFarm,Dairy,Milk,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,500.0,ml,34.73,30.95,30.95,False
+OBS00172,2024-10-01,PRD003,FreshFarm Whole Milk,FreshFarm,Dairy,Milk,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,442.28,ml,29.31,26.41,26.41,False
+OBS00173,2024-11-01,PRD003,FreshFarm Whole Milk,FreshFarm,Dairy,Milk,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,442.28,ml,29.5,26.14,26.14,False
+OBS00174,2024-12-01,PRD003,FreshFarm Whole Milk,FreshFarm,Dairy,Milk,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,442.28,ml,29.82,26.78,26.78,False
+OBS00175,2025-01-01,PRD003,FreshFarm Whole Milk,FreshFarm,Dairy,Milk,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,442.28,ml,29.76,26.33,26.33,False
+OBS00176,2025-02-01,PRD003,FreshFarm Whole Milk,FreshFarm,Dairy,Milk,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,442.28,ml,29.68,26.26,26.26,False
+OBS00177,2025-03-01,PRD003,FreshFarm Whole Milk,FreshFarm,Dairy,Milk,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,442.28,ml,29.66,26.1,26.1,False
+OBS00178,2025-04-01,PRD003,FreshFarm Whole Milk,FreshFarm,Dairy,Milk,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,442.28,ml,29.92,26.43,26.43,False
+OBS00179,2025-05-01,PRD003,FreshFarm Whole Milk,FreshFarm,Dairy,Milk,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,442.28,ml,28.78,26.06,26.06,False
+OBS00180,2025-06-01,PRD003,FreshFarm Whole Milk,FreshFarm,Dairy,Milk,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,442.28,ml,29.35,26.04,26.04,False
+OBS00181,2024-01-01,PRD003,FreshFarm Whole Milk,FreshFarm,Dairy,Milk,STR003,ValueZone Retail,Discount,Delhi,500.0,ml,34.39,30.59,30.59,False
+OBS00182,2024-02-01,PRD003,FreshFarm Whole Milk,FreshFarm,Dairy,Milk,STR003,ValueZone Retail,Discount,Delhi,500.0,ml,34.97,30.46,30.46,False
+OBS00183,2024-03-01,PRD003,FreshFarm Whole Milk,FreshFarm,Dairy,Milk,STR003,ValueZone Retail,Discount,Delhi,500.0,ml,34.08,29.66,29.66,False
+OBS00184,2024-04-01,PRD003,FreshFarm Whole Milk,FreshFarm,Dairy,Milk,STR003,ValueZone Retail,Discount,Delhi,500.0,ml,33.74,30.66,30.66,False
+OBS00185,2024-05-01,PRD003,FreshFarm Whole Milk,FreshFarm,Dairy,Milk,STR003,ValueZone Retail,Discount,Delhi,500.0,ml,34.03,30.14,30.14,False
+OBS00186,2024-06-01,PRD003,FreshFarm Whole Milk,FreshFarm,Dairy,Milk,STR003,ValueZone Retail,Discount,Delhi,500.0,ml,33.57,30.48,30.48,False
+OBS00187,2024-07-01,PRD003,FreshFarm Whole Milk,FreshFarm,Dairy,Milk,STR003,ValueZone Retail,Discount,Delhi,500.0,ml,33.71,30.56,30.56,False
+OBS00188,2024-08-01,PRD003,FreshFarm Whole Milk,FreshFarm,Dairy,Milk,STR003,ValueZone Retail,Discount,Delhi,500.0,ml,33.74,30.48,30.48,False
+OBS00189,2024-09-01,PRD003,FreshFarm Whole Milk,FreshFarm,Dairy,Milk,STR003,ValueZone Retail,Discount,Delhi,500.0,ml,35.05,30.63,30.63,False
+OBS00190,2024-10-01,PRD003,FreshFarm Whole Milk,FreshFarm,Dairy,Milk,STR003,ValueZone Retail,Discount,Delhi,500.0,ml,36.91,32.93,32.93,False
+OBS00191,2024-11-01,PRD003,FreshFarm Whole Milk,FreshFarm,Dairy,Milk,STR003,ValueZone Retail,Discount,Delhi,500.0,ml,37.46,33.31,33.31,False
+OBS00192,2024-12-01,PRD003,FreshFarm Whole Milk,FreshFarm,Dairy,Milk,STR003,ValueZone Retail,Discount,Delhi,500.0,ml,,,,False
+OBS00193,2025-01-01,PRD003,FreshFarm Whole Milk,FreshFarm,Dairy,Milk,STR003,ValueZone Retail,Discount,Delhi,500.0,ml,37.34,32.92,32.92,False
+OBS00194,2025-02-01,PRD003,FreshFarm Whole Milk,FreshFarm,Dairy,Milk,STR003,ValueZone Retail,Discount,Delhi,500.0,ml,36.67,33.05,33.05,False
+OBS00195,2025-03-01,PRD003,FreshFarm Whole Milk,FreshFarm,Dairy,Milk,STR003,ValueZone Retail,Discount,Delhi,500.0,ml,36.78,32.49,32.49,False
+OBS00196,2025-04-01,PRD003,FreshFarm Whole Milk,FreshFarm,Dairy,Milk,STR003,ValueZone Retail,Discount,Delhi,500.0,ml,34.7,30.76,30.76,True
+OBS00197,2025-05-01,PRD003,FreshFarm Whole Milk,FreshFarm,Dairy,Milk,STR003,ValueZone Retail,Discount,Delhi,500.0,ml,37.07,32.42,32.42,False
+OBS00198,2025-06-01,PRD003,FreshFarm Whole Milk,FreshFarm,Dairy,Milk,STR003,ValueZone Retail,Discount,Delhi,,ml,37.45,32.76,32.76,False
+OBS00199,2024-01-01,PRD003,FreshFarm Whole Milk,FreshFarm,Dairy,Milk,STR004,FreshChoice Store,Supermarket,Pune,500.0,ml,34.87,31.51,31.51,False
+OBS00200,2024-02-01,PRD003,FreshFarm Whole Milk,FreshFarm,Dairy,Milk,STR004,FreshChoice Store,Supermarket,Pune,,ml,34.83,31.28,31.28,False
+OBS00201,2024-03-01,PRD003,FreshFarm Whole Milk,FreshFarm,Dairy,Milk,STR004,FreshChoice Store,Supermarket,Pune,500.0,ml,34.79,30.99,30.99,False
+OBS00202,2024-04-01,PRD003,FreshFarm Whole Milk,FreshFarm,Dairy,Milk,STR004,FreshChoice Store,Supermarket,Pune,500.0,ml,35.38,31.29,31.29,False
+OBS00203,2024-05-01,PRD003,FreshFarm Whole Milk,FreshFarm,Dairy,Milk,STR004,FreshChoice Store,Supermarket,Pune,500.0,ml,35.94,31.75,31.75,False
+OBS00204,2024-06-01,PRD003,FreshFarm Whole Milk,FreshFarm,Dairy,Milk,STR004,FreshChoice Store,Supermarket,Pune,500.0,ml,34.13,30.87,30.87,False
+OBS00205,2024-07-01,PRD003,FreshFarm Whole Milk,FreshFarm,Dairy,Milk,STR004,FreshChoice Store,Supermarket,Pune,500.0,ml,35.14,31.73,31.73,False
+OBS00206,2024-08-01,PRD003,FreshFarm Whole Milk,FreshFarm,Dairy,Milk,STR004,FreshChoice Store,Supermarket,Pune,500.0,ml,34.68,30.99,30.99,False
+OBS00207,2024-09-01,PRD003,FreshFarm Whole Milk,FreshFarm,Dairy,Milk,STR004,FreshChoice Store,Supermarket,Pune,500.0,ml,36.0,31.59,31.59,False
+OBS00208,2024-10-01,PRD003,FreshFarm Whole Milk,FreshFarm,Dairy,Milk,STR004,FreshChoice Store,Supermarket,Pune,405.72,ml,40.77,35.63,35.63,False
+OBS00209,2024-11-01,PRD003,FreshFarm Whole Milk,FreshFarm,Dairy,Milk,STR004,FreshChoice Store,Supermarket,Pune,405.72,ml,39.02,34.97,34.97,False
+OBS00210,2024-12-01,PRD003,FreshFarm Whole Milk,FreshFarm,Dairy,Milk,STR004,FreshChoice Store,Supermarket,Pune,405.72,ml,39.14,34.83,34.83,False
+OBS00211,2025-01-01,PRD003,FreshFarm Whole Milk,FreshFarm,Dairy,Milk,STR004,FreshChoice Store,Supermarket,Pune,405.72,ml,38.62,34.52,34.52,False
+OBS00212,2025-02-01,PRD003,FreshFarm Whole Milk,FreshFarm,Dairy,Milk,STR004,FreshChoice Store,Supermarket,Pune,405.72,ml,36.64,32.7,32.7,True
+OBS00213,2025-03-01,PRD003,FreshFarm Whole Milk,FreshFarm,Dairy,Milk,STR004,FreshChoice Store,Supermarket,Pune,405.72,ml,39.27,35.62,35.62,False
+OBS00214,2025-04-01,PRD003,FreshFarm Whole Milk,FreshFarm,Dairy,Milk,STR004,FreshChoice Store,Supermarket,Pune,405.72,ml,38.55,34.8,34.8,False
+OBS00215,2025-05-01,PRD003,FreshFarm Whole Milk,FreshFarm,Dairy,Milk,STR004,FreshChoice Store,Supermarket,Pune,405.72,ml,38.78,35.07,35.07,False
+OBS00216,2025-06-01,PRD003,FreshFarm Whole Milk,FreshFarm,Dairy,Milk,STR004,FreshChoice Store,Supermarket,Pune,405.72,ml,39.6,34.78,34.78,False
+OBS00217,2024-01-01,PRD004,CleanSkin Face Wash,CleanSkin,Personal Care,Face Wash,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,150.0,ml,105.3,94.95,94.95,True
+OBS00218,2024-02-01,PRD004,CleanSkin Face Wash,CleanSkin,Personal Care,Face Wash,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,,ml,115.42,100.94,100.94,False
+OBS00219,2024-03-01,PRD004,CleanSkin Face Wash,CleanSkin,Personal Care,Face Wash,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,150.0,ml,110.58,100.39,100.39,False
+OBS00220,2024-04-01,PRD004,CleanSkin Face Wash,CleanSkin,Personal Care,Face Wash,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,150.0,ml,113.09,101.11,101.11,False
+OBS00221,2024-05-01,PRD004,CleanSkin Face Wash,CleanSkin,Personal Care,Face Wash,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,150.0,ml,111.38,101.01,101.01,False
+OBS00222,2024-06-01,PRD004,CleanSkin Face Wash,CleanSkin,Personal Care,Face Wash,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,150.0,ml,111.9,98.75,98.75,False
+OBS00223,2024-07-01,PRD004,CleanSkin Face Wash,CleanSkin,Personal Care,Face Wash,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,150.0,ml,110.64,100.07,100.07,False
+OBS00224,2024-08-01,PRD004,CleanSkin Face Wash,CleanSkin,Personal Care,Face Wash,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,150.0,ml,113.16,99.84,99.84,False
+OBS00225,2024-09-01,PRD004,CleanSkin Face Wash,CleanSkin,Personal Care,Face Wash,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,,ml,109.62,98.3,98.3,False
+OBS00226,2024-10-01,PRD004,CleanSkin Face Wash,CleanSkin,Personal Care,Face Wash,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,130.67,ml,,,,False
+OBS00227,2024-11-01,PRD004,CleanSkin Face Wash,CleanSkin,Personal Care,Face Wash,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,130.67,ml,91.81,80.42,80.42,False
+OBS00228,2024-12-01,PRD004,CleanSkin Face Wash,CleanSkin,Personal Care,Face Wash,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,,ml,88.48,77.21,77.21,True
+OBS00229,2025-01-01,PRD004,CleanSkin Face Wash,CleanSkin,Personal Care,Face Wash,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,130.67,ml,92.65,82.65,82.65,False
+OBS00230,2025-02-01,PRD004,CleanSkin Face Wash,CleanSkin,Personal Care,Face Wash,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,130.67,ml,80.82,70.79,70.79,True
+OBS00231,2025-03-01,PRD004,CleanSkin Face Wash,CleanSkin,Personal Care,Face Wash,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,130.67,ml,93.56,82.84,82.84,False
+OBS00232,2025-04-01,PRD004,CleanSkin Face Wash,CleanSkin,Personal Care,Face Wash,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,130.67,ml,91.06,81.55,81.55,False
+OBS00233,2025-05-01,PRD004,CleanSkin Face Wash,CleanSkin,Personal Care,Face Wash,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,130.67,ml,92.07,80.39,80.39,False
+OBS00234,2025-06-01,PRD004,CleanSkin Face Wash,CleanSkin,Personal Care,Face Wash,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,130.67,ml,90.04,80.98,80.98,False
+OBS00235,2024-01-01,PRD004,CleanSkin Face Wash,CleanSkin,Personal Care,Face Wash,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,150.0,ml,109.39,95.32,95.32,False
+OBS00236,2024-02-01,PRD004,CleanSkin Face Wash,CleanSkin,Personal Care,Face Wash,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,150.0,ml,110.09,97.08,97.08,False
+OBS00237,2024-03-01,PRD004,CleanSkin Face Wash,CleanSkin,Personal Care,Face Wash,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,150.0,ml,112.63,98.06,98.06,False
+OBS00238,2024-04-01,PRD004,CleanSkin Face Wash,CleanSkin,Personal Care,Face Wash,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,150.0,ml,109.28,95.87,95.87,False
+OBS00239,2024-05-01,PRD004,CleanSkin Face Wash,CleanSkin,Personal Care,Face Wash,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,150.0,ml,106.81,96.94,96.94,False
+OBS00240,2024-06-01,PRD004,CleanSkin Face Wash,CleanSkin,Personal Care,Face Wash,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,150.0,ml,106.12,96.08,96.08,False
+OBS00241,2024-07-01,PRD004,CleanSkin Face Wash,CleanSkin,Personal Care,Face Wash,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,150.0,ml,110.22,96.95,96.95,False
+OBS00242,2024-08-01,PRD004,CleanSkin Face Wash,CleanSkin,Personal Care,Face Wash,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,150.0,ml,107.16,94.81,94.81,False
+OBS00243,2024-09-01,PRD004,CleanSkin Face Wash,CleanSkin,Personal Care,Face Wash,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,150.0,ml,110.29,96.59,96.59,False
+OBS00244,2024-10-01,PRD004,CleanSkin Face Wash,CleanSkin,Personal Care,Face Wash,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,134.74,ml,107.03,94.68,94.68,True
+OBS00245,2024-11-01,PRD004,CleanSkin Face Wash,CleanSkin,Personal Care,Face Wash,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,134.74,ml,115.29,101.67,101.67,False
+OBS00246,2024-12-01,PRD004,CleanSkin Face Wash,CleanSkin,Personal Care,Face Wash,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,134.74,ml,113.24,100.4,100.4,False
+OBS00247,2025-01-01,PRD004,CleanSkin Face Wash,CleanSkin,Personal Care,Face Wash,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,134.74,ml,115.01,101.76,101.76,False
+OBS00248,2025-02-01,PRD004,CleanSkin Face Wash,CleanSkin,Personal Care,Face Wash,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,134.74,ml,112.44,100.8,100.8,False
+OBS00249,2025-03-01,PRD004,CleanSkin Face Wash,CleanSkin,Personal Care,Face Wash,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,134.74,ml,113.59,102.87,102.87,False
+OBS00250,2025-04-01,PRD004,CleanSkin Face Wash,CleanSkin,Personal Care,Face Wash,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,134.74,ml,116.32,102.47,102.47,False
+OBS00251,2025-05-01,PRD004,CleanSkin Face Wash,CleanSkin,Personal Care,Face Wash,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,134.74,ml,117.95,104.06,104.06,False
+OBS00252,2025-06-01,PRD004,CleanSkin Face Wash,CleanSkin,Personal Care,Face Wash,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,134.74,ml,102.54,90.08,90.08,True
+OBS00253,2024-01-01,PRD004,CleanSkin Face Wash,CleanSkin,Personal Care,Face Wash,STR003,ValueZone Retail,Discount,Delhi,150.0,ml,101.25,88.68,88.68,True
+OBS00254,2024-02-01,PRD004,CleanSkin Face Wash,CleanSkin,Personal Care,Face Wash,STR003,ValueZone Retail,Discount,Delhi,150.0,ml,96.66,86.4,86.4,True
+OBS00255,2024-03-01,PRD004,CleanSkin Face Wash,CleanSkin,Personal Care,Face Wash,STR003,ValueZone Retail,Discount,Delhi,150.0,ml,105.28,94.99,94.99,False
+OBS00256,2024-04-01,PRD004,CleanSkin Face Wash,CleanSkin,Personal Care,Face Wash,STR003,ValueZone Retail,Discount,Delhi,150.0,ml,107.79,96.05,96.05,False
+OBS00257,2024-05-01,PRD004,CleanSkin Face Wash,CleanSkin,Personal Care,Face Wash,STR003,ValueZone Retail,Discount,Delhi,150.0,ml,106.49,95.46,95.46,False
+OBS00258,2024-06-01,PRD004,CleanSkin Face Wash,CleanSkin,Personal Care,Face Wash,STR003,ValueZone Retail,Discount,Delhi,150.0,ml,111.85,97.48,97.48,False
+OBS00259,2024-07-01,PRD004,CleanSkin Face Wash,CleanSkin,Personal Care,Face Wash,STR003,ValueZone Retail,Discount,Delhi,150.0,ml,110.56,98.16,98.16,False
+OBS00260,2024-08-01,PRD004,CleanSkin Face Wash,CleanSkin,Personal Care,Face Wash,STR003,ValueZone Retail,Discount,Delhi,150.0,ml,109.12,98.09,98.09,False
+OBS00261,2024-09-01,PRD004,CleanSkin Face Wash,CleanSkin,Personal Care,Face Wash,STR003,ValueZone Retail,Discount,Delhi,150.0,ml,110.62,96.84,96.84,False
+OBS00262,2024-10-01,PRD004,CleanSkin Face Wash,CleanSkin,Personal Care,Face Wash,STR003,ValueZone Retail,Discount,Delhi,132.77,ml,117.74,104.95,104.95,False
+OBS00263,2024-11-01,PRD004,CleanSkin Face Wash,CleanSkin,Personal Care,Face Wash,STR003,ValueZone Retail,Discount,Delhi,132.77,ml,116.42,105.71,105.71,False
+OBS00264,2024-12-01,PRD004,CleanSkin Face Wash,CleanSkin,Personal Care,Face Wash,STR003,ValueZone Retail,Discount,Delhi,132.77,ml,114.11,102.0,102.0,False
+OBS00265,2025-01-01,PRD004,CleanSkin Face Wash,CleanSkin,Personal Care,Face Wash,STR003,ValueZone Retail,Discount,Delhi,132.77,ml,116.11,101.89,101.89,False
+OBS00266,2025-02-01,PRD004,CleanSkin Face Wash,CleanSkin,Personal Care,Face Wash,STR003,ValueZone Retail,Discount,Delhi,132.77,ml,113.29,102.35,102.35,False
+OBS00267,2025-03-01,PRD004,CleanSkin Face Wash,CleanSkin,Personal Care,Face Wash,STR003,ValueZone Retail,Discount,Delhi,132.77,ml,,,,False
+OBS00268,2025-04-01,PRD004,CleanSkin Face Wash,CleanSkin,Personal Care,Face Wash,STR003,ValueZone Retail,Discount,Delhi,132.77,ml,115.84,102.84,102.84,False
+OBS00269,2025-05-01,PRD004,CleanSkin Face Wash,CleanSkin,Personal Care,Face Wash,STR003,ValueZone Retail,Discount,Delhi,132.77,ml,114.61,102.24,102.24,False
+OBS00270,2025-06-01,PRD004,CleanSkin Face Wash,CleanSkin,Personal Care,Face Wash,STR003,ValueZone Retail,Discount,Delhi,132.77,ml,118.72,105.07,105.07,False
+OBS00271,2024-01-01,PRD004,CleanSkin Face Wash,CleanSkin,Personal Care,Face Wash,STR004,FreshChoice Store,Supermarket,Pune,,ml,112.44,100.61,100.61,False
+OBS00272,2024-02-01,PRD004,CleanSkin Face Wash,CleanSkin,Personal Care,Face Wash,STR004,FreshChoice Store,Supermarket,Pune,150.0,ml,112.46,100.59,100.59,False
+OBS00273,2024-03-01,PRD004,CleanSkin Face Wash,CleanSkin,Personal Care,Face Wash,STR004,FreshChoice Store,Supermarket,Pune,150.0,ml,112.44,102.13,102.13,False
+OBS00274,2024-04-01,PRD004,CleanSkin Face Wash,CleanSkin,Personal Care,Face Wash,STR004,FreshChoice Store,Supermarket,Pune,150.0,ml,101.13,90.47,90.47,True
+OBS00275,2024-05-01,PRD004,CleanSkin Face Wash,CleanSkin,Personal Care,Face Wash,STR004,FreshChoice Store,Supermarket,Pune,150.0,ml,111.3,98.57,98.57,False
+OBS00276,2024-06-01,PRD004,CleanSkin Face Wash,CleanSkin,Personal Care,Face Wash,STR004,FreshChoice Store,Supermarket,Pune,150.0,ml,114.73,101.34,101.34,False
+OBS00277,2024-07-01,PRD004,CleanSkin Face Wash,CleanSkin,Personal Care,Face Wash,STR004,FreshChoice Store,Supermarket,Pune,150.0,ml,112.72,101.63,101.63,False
+OBS00278,2024-08-01,PRD004,CleanSkin Face Wash,CleanSkin,Personal Care,Face Wash,STR004,FreshChoice Store,Supermarket,Pune,150.0,ml,109.72,98.84,98.84,False
+OBS00279,2024-09-01,PRD004,CleanSkin Face Wash,CleanSkin,Personal Care,Face Wash,STR004,FreshChoice Store,Supermarket,Pune,150.0,ml,113.64,101.47,101.47,False
+OBS00280,2024-10-01,PRD004,CleanSkin Face Wash,CleanSkin,Personal Care,Face Wash,STR004,FreshChoice Store,Supermarket,Pune,134.12,ml,101.04,91.65,91.65,True
+OBS00281,2024-11-01,PRD004,CleanSkin Face Wash,CleanSkin,Personal Care,Face Wash,STR004,FreshChoice Store,Supermarket,Pune,134.12,ml,113.04,100.93,100.93,False
+OBS00282,2024-12-01,PRD004,CleanSkin Face Wash,CleanSkin,Personal Care,Face Wash,STR004,FreshChoice Store,Supermarket,Pune,134.12,ml,113.53,100.06,100.06,False
+OBS00283,2025-01-01,PRD004,CleanSkin Face Wash,CleanSkin,Personal Care,Face Wash,STR004,FreshChoice Store,Supermarket,Pune,134.12,ml,111.87,99.77,99.77,False
+OBS00284,2025-02-01,PRD004,CleanSkin Face Wash,CleanSkin,Personal Care,Face Wash,STR004,FreshChoice Store,Supermarket,Pune,134.12,ml,110.54,100.03,100.03,False
+OBS00285,2025-03-01,PRD004,CleanSkin Face Wash,CleanSkin,Personal Care,Face Wash,STR004,FreshChoice Store,Supermarket,Pune,134.12,ml,110.41,99.62,99.62,False
+OBS00286,2025-04-01,PRD004,CleanSkin Face Wash,CleanSkin,Personal Care,Face Wash,STR004,FreshChoice Store,Supermarket,Pune,134.12,ml,113.17,100.08,100.08,False
+OBS00287,2025-05-01,PRD004,CleanSkin Face Wash,CleanSkin,Personal Care,Face Wash,STR004,FreshChoice Store,Supermarket,Pune,134.12,ml,113.41,100.05,100.05,False
+OBS00288,2025-06-01,PRD004,CleanSkin Face Wash,CleanSkin,Personal Care,Face Wash,STR004,FreshChoice Store,Supermarket,Pune,134.12,ml,110.08,99.93,99.93,False
+OBS00289,2024-01-01,PRD005,ChipMunch Potato Chips,ChipMunch,Snacks,Chips,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,100.0,g,22.7,20.31,20.31,False
+OBS00290,2024-02-01,PRD005,ChipMunch Potato Chips,ChipMunch,Snacks,Chips,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,100.0,g,20.12,17.93,17.93,True
+OBS00291,2024-03-01,PRD005,ChipMunch Potato Chips,ChipMunch,Snacks,Chips,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,100.0,g,22.29,20.01,20.01,False
+OBS00292,2024-04-01,PRD005,ChipMunch Potato Chips,ChipMunch,Snacks,Chips,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,100.0,g,19.91,18.01,18.01,True
+OBS00293,2024-05-01,PRD005,ChipMunch Potato Chips,ChipMunch,Snacks,Chips,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,100.0,g,23.35,20.58,20.58,False
+OBS00294,2024-06-01,PRD005,ChipMunch Potato Chips,ChipMunch,Snacks,Chips,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,100.0,g,23.02,20.76,20.76,False
+OBS00295,2024-07-01,PRD005,ChipMunch Potato Chips,ChipMunch,Snacks,Chips,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,100.0,g,23.6,20.53,20.53,False
+OBS00296,2024-08-01,PRD005,ChipMunch Potato Chips,ChipMunch,Snacks,Chips,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,100.0,g,22.85,20.49,20.49,False
+OBS00297,2024-09-01,PRD005,ChipMunch Potato Chips,ChipMunch,Snacks,Chips,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,100.0,g,22.45,20.08,20.08,False
+OBS00298,2024-10-01,PRD005,ChipMunch Potato Chips,ChipMunch,Snacks,Chips,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,87.24,g,20.88,18.5,18.5,False
+OBS00299,2024-11-01,PRD005,ChipMunch Potato Chips,ChipMunch,Snacks,Chips,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,87.24,g,20.15,18.27,18.27,False
+OBS00300,2024-12-01,PRD005,ChipMunch Potato Chips,ChipMunch,Snacks,Chips,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,87.24,g,20.41,18.22,18.22,False
+OBS00301,2025-01-01,PRD005,ChipMunch Potato Chips,ChipMunch,Snacks,Chips,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,87.24,g,20.61,18.35,18.35,False
+OBS00302,2025-02-01,PRD005,ChipMunch Potato Chips,ChipMunch,Snacks,Chips,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,87.24,g,20.67,18.3,18.3,False
+OBS00303,2025-03-01,PRD005,ChipMunch Potato Chips,ChipMunch,Snacks,Chips,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,87.24,g,21.1,18.49,18.49,False
+OBS00304,2025-04-01,PRD005,ChipMunch Potato Chips,ChipMunch,Snacks,Chips,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,87.24,g,20.34,18.3,18.3,False
+OBS00305,2025-05-01,PRD005,ChipMunch Potato Chips,ChipMunch,Snacks,Chips,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,87.24,g,20.66,18.62,18.62,False
+OBS00306,2025-06-01,PRD005,ChipMunch Potato Chips,ChipMunch,Snacks,Chips,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,87.24,g,20.57,18.62,18.62,False
+OBS00307,2024-01-01,PRD005,ChipMunch Potato Chips,ChipMunch,Snacks,Chips,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,100.0,g,22.62,20.25,20.25,False
+OBS00308,2024-02-01,PRD005,ChipMunch Potato Chips,ChipMunch,Snacks,Chips,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,100.0,g,21.88,19.22,19.22,True
+OBS00309,2024-03-01,PRD005,ChipMunch Potato Chips,ChipMunch,Snacks,Chips,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,100.0,g,22.02,19.99,19.99,False
+OBS00310,2024-04-01,PRD005,ChipMunch Potato Chips,ChipMunch,Snacks,Chips,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,100.0,g,22.8,20.5,20.5,False
+OBS00311,2024-05-01,PRD005,ChipMunch Potato Chips,ChipMunch,Snacks,Chips,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,100.0,g,22.64,20.43,20.43,False
+OBS00312,2024-06-01,PRD005,ChipMunch Potato Chips,ChipMunch,Snacks,Chips,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,100.0,g,22.99,20.12,20.12,False
+OBS00313,2024-07-01,PRD005,ChipMunch Potato Chips,ChipMunch,Snacks,Chips,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,100.0,g,22.8,20.04,20.04,False
+OBS00314,2024-08-01,PRD005,ChipMunch Potato Chips,ChipMunch,Snacks,Chips,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,100.0,g,22.67,20.2,20.2,False
+OBS00315,2024-09-01,PRD005,ChipMunch Potato Chips,ChipMunch,Snacks,Chips,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,100.0,g,21.57,18.79,18.79,True
+OBS00316,2024-10-01,PRD005,ChipMunch Potato Chips,ChipMunch,Snacks,Chips,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,89.02,g,26.71,23.23,23.23,False
+OBS00317,2024-11-01,PRD005,ChipMunch Potato Chips,ChipMunch,Snacks,Chips,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,89.02,g,25.53,22.8,22.8,False
+OBS00318,2024-12-01,PRD005,ChipMunch Potato Chips,ChipMunch,Snacks,Chips,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,89.02,g,25.4,22.8,22.8,False
+OBS00319,2025-01-01,PRD005,ChipMunch Potato Chips,ChipMunch,Snacks,Chips,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,89.02,g,25.23,22.92,22.92,False
+OBS00320,2025-02-01,PRD005,ChipMunch Potato Chips,ChipMunch,Snacks,Chips,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,89.02,g,25.18,22.48,22.48,False
+OBS00321,2025-03-01,PRD005,ChipMunch Potato Chips,ChipMunch,Snacks,Chips,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,89.02,g,22.74,20.32,20.32,True
+OBS00322,2025-04-01,PRD005,ChipMunch Potato Chips,ChipMunch,Snacks,Chips,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,89.02,g,25.76,22.79,22.79,False
+OBS00323,2025-05-01,PRD005,ChipMunch Potato Chips,ChipMunch,Snacks,Chips,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,89.02,g,25.37,22.5,22.5,False
+OBS00324,2025-06-01,PRD005,ChipMunch Potato Chips,ChipMunch,Snacks,Chips,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,89.02,g,25.03,22.71,22.71,False
+OBS00325,2024-01-01,PRD005,ChipMunch Potato Chips,ChipMunch,Snacks,Chips,STR003,ValueZone Retail,Discount,Delhi,100.0,g,21.55,19.15,19.15,False
+OBS00326,2024-02-01,PRD005,ChipMunch Potato Chips,ChipMunch,Snacks,Chips,STR003,ValueZone Retail,Discount,Delhi,100.0,g,21.76,19.14,19.14,False
+OBS00327,2024-03-01,PRD005,ChipMunch Potato Chips,ChipMunch,Snacks,Chips,STR003,ValueZone Retail,Discount,Delhi,100.0,g,21.71,19.12,19.12,False
+OBS00328,2024-04-01,PRD005,ChipMunch Potato Chips,ChipMunch,Snacks,Chips,STR003,ValueZone Retail,Discount,Delhi,100.0,g,21.97,19.12,19.12,False
+OBS00329,2024-05-01,PRD005,ChipMunch Potato Chips,ChipMunch,Snacks,Chips,STR003,ValueZone Retail,Discount,Delhi,100.0,g,21.3,19.34,19.34,False
+OBS00330,2024-06-01,PRD005,ChipMunch Potato Chips,ChipMunch,Snacks,Chips,STR003,ValueZone Retail,Discount,Delhi,100.0,g,21.74,19.25,19.25,False
+OBS00331,2024-07-01,PRD005,ChipMunch Potato Chips,ChipMunch,Snacks,Chips,STR003,ValueZone Retail,Discount,Delhi,100.0,g,21.99,19.44,19.44,False
+OBS00332,2024-08-01,PRD005,ChipMunch Potato Chips,ChipMunch,Snacks,Chips,STR003,ValueZone Retail,Discount,Delhi,100.0,g,22.42,19.54,19.54,False
+OBS00333,2024-09-01,PRD005,ChipMunch Potato Chips,ChipMunch,Snacks,Chips,STR003,ValueZone Retail,Discount,Delhi,100.0,g,18.74,16.72,16.72,True
+OBS00334,2024-10-01,PRD005,ChipMunch Potato Chips,ChipMunch,Snacks,Chips,STR003,ValueZone Retail,Discount,Delhi,88.85,g,21.69,19.6,19.6,False
+OBS00335,2024-11-01,PRD005,ChipMunch Potato Chips,ChipMunch,Snacks,Chips,STR003,ValueZone Retail,Discount,Delhi,88.85,g,21.25,19.05,19.05,False
+OBS00336,2024-12-01,PRD005,ChipMunch Potato Chips,ChipMunch,Snacks,Chips,STR003,ValueZone Retail,Discount,Delhi,88.85,g,21.66,19.02,19.02,False
+OBS00337,2025-01-01,PRD005,ChipMunch Potato Chips,ChipMunch,Snacks,Chips,STR003,ValueZone Retail,Discount,Delhi,88.85,g,21.58,19.44,19.44,False
+OBS00338,2025-02-01,PRD005,ChipMunch Potato Chips,ChipMunch,Snacks,Chips,STR003,ValueZone Retail,Discount,Delhi,88.85,g,21.27,19.08,19.08,False
+OBS00339,2025-03-01,PRD005,ChipMunch Potato Chips,ChipMunch,Snacks,Chips,STR003,ValueZone Retail,Discount,Delhi,88.85,g,21.36,19.11,19.11,False
+OBS00340,2025-04-01,PRD005,ChipMunch Potato Chips,ChipMunch,Snacks,Chips,STR003,ValueZone Retail,Discount,Delhi,88.85,g,22.23,19.61,19.61,False
+OBS00341,2025-05-01,PRD005,ChipMunch Potato Chips,ChipMunch,Snacks,Chips,STR003,ValueZone Retail,Discount,Delhi,88.85,g,21.87,19.18,19.18,False
+OBS00342,2025-06-01,PRD005,ChipMunch Potato Chips,ChipMunch,Snacks,Chips,STR003,ValueZone Retail,Discount,Delhi,88.85,g,21.45,19.11,19.11,False
+OBS00343,2024-01-01,PRD005,ChipMunch Potato Chips,ChipMunch,Snacks,Chips,STR004,FreshChoice Store,Supermarket,Pune,100.0,g,22.56,20.26,20.26,False
+OBS00344,2024-02-01,PRD005,ChipMunch Potato Chips,ChipMunch,Snacks,Chips,STR004,FreshChoice Store,Supermarket,Pune,100.0,g,23.1,20.17,20.17,False
+OBS00345,2024-03-01,PRD005,ChipMunch Potato Chips,ChipMunch,Snacks,Chips,STR004,FreshChoice Store,Supermarket,Pune,100.0,g,22.78,20.27,20.27,False
+OBS00346,2024-04-01,PRD005,ChipMunch Potato Chips,ChipMunch,Snacks,Chips,STR004,FreshChoice Store,Supermarket,Pune,100.0,g,22.87,20.64,20.64,False
+OBS00347,2024-05-01,PRD005,ChipMunch Potato Chips,ChipMunch,Snacks,Chips,STR004,FreshChoice Store,Supermarket,Pune,100.0,g,23.46,20.62,20.62,False
+OBS00348,2024-06-01,PRD005,ChipMunch Potato Chips,ChipMunch,Snacks,Chips,STR004,FreshChoice Store,Supermarket,Pune,100.0,g,23.02,20.32,20.32,False
+OBS00349,2024-07-01,PRD005,ChipMunch Potato Chips,ChipMunch,Snacks,Chips,STR004,FreshChoice Store,Supermarket,Pune,100.0,g,23.24,20.28,20.28,False
+OBS00350,2024-08-01,PRD005,ChipMunch Potato Chips,ChipMunch,Snacks,Chips,STR004,FreshChoice Store,Supermarket,Pune,100.0,g,23.32,20.43,20.43,False
+OBS00351,2024-09-01,PRD005,ChipMunch Potato Chips,ChipMunch,Snacks,Chips,STR004,FreshChoice Store,Supermarket,Pune,100.0,g,23.1,20.73,20.73,False
+OBS00352,2024-10-01,PRD005,ChipMunch Potato Chips,ChipMunch,Snacks,Chips,STR004,FreshChoice Store,Supermarket,Pune,100.0,g,24.75,22.05,22.05,False
+OBS00353,2024-11-01,PRD005,ChipMunch Potato Chips,ChipMunch,Snacks,Chips,STR004,FreshChoice Store,Supermarket,Pune,100.0,g,25.15,22.35,22.35,False
+OBS00354,2024-12-01,PRD005,ChipMunch Potato Chips,ChipMunch,Snacks,Chips,STR004,FreshChoice Store,Supermarket,Pune,100.0,g,24.94,22.02,22.02,False
+OBS00355,2025-01-01,PRD005,ChipMunch Potato Chips,ChipMunch,Snacks,Chips,STR004,FreshChoice Store,Supermarket,Pune,100.0,g,21.99,19.81,19.81,True
+OBS00356,2025-02-01,PRD005,ChipMunch Potato Chips,ChipMunch,Snacks,Chips,STR004,FreshChoice Store,Supermarket,Pune,100.0,g,24.92,22.33,22.33,False
+OBS00357,2025-03-01,PRD005,ChipMunch Potato Chips,ChipMunch,Snacks,Chips,STR004,FreshChoice Store,Supermarket,Pune,100.0,g,25.39,22.14,22.14,False
+OBS00358,2025-04-01,PRD005,ChipMunch Potato Chips,ChipMunch,Snacks,Chips,STR004,FreshChoice Store,Supermarket,Pune,100.0,g,24.33,21.79,21.79,False
+OBS00359,2025-05-01,PRD005,ChipMunch Potato Chips,ChipMunch,Snacks,Chips,STR004,FreshChoice Store,Supermarket,Pune,100.0,g,24.79,22.3,22.3,False
+OBS00360,2025-06-01,PRD005,ChipMunch Potato Chips,ChipMunch,Snacks,Chips,STR004,FreshChoice Store,Supermarket,Pune,100.0,g,25.65,22.38,22.38,False
+OBS00361,2024-01-01,PRD006,BrightSmile Toothpaste,BrightSmile,Personal Care,Toothpaste,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,200.0,g,99.98,87.1,87.1,False
+OBS00362,2024-02-01,PRD006,BrightSmile Toothpaste,BrightSmile,Personal Care,Toothpaste,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,200.0,g,98.23,86.54,86.54,False
+OBS00363,2024-03-01,PRD006,BrightSmile Toothpaste,BrightSmile,Personal Care,Toothpaste,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,200.0,g,100.21,88.05,88.05,False
+OBS00364,2024-04-01,PRD006,BrightSmile Toothpaste,BrightSmile,Personal Care,Toothpaste,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,200.0,g,98.27,87.24,87.24,False
+OBS00365,2024-05-01,PRD006,BrightSmile Toothpaste,BrightSmile,Personal Care,Toothpaste,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,200.0,g,98.64,86.14,86.14,False
+OBS00366,2024-06-01,PRD006,BrightSmile Toothpaste,BrightSmile,Personal Care,Toothpaste,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,200.0,g,96.03,85.59,85.59,False
+OBS00367,2024-07-01,PRD006,BrightSmile Toothpaste,BrightSmile,Personal Care,Toothpaste,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,200.0,g,97.91,87.24,87.24,False
+OBS00368,2024-08-01,PRD006,BrightSmile Toothpaste,BrightSmile,Personal Care,Toothpaste,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,200.0,g,95.96,85.08,85.08,False
+OBS00369,2024-09-01,PRD006,BrightSmile Toothpaste,BrightSmile,Personal Care,Toothpaste,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,200.0,g,,,,False
+OBS00370,2024-10-01,PRD006,BrightSmile Toothpaste,BrightSmile,Personal Care,Toothpaste,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,200.0,g,91.07,82.56,82.56,True
+OBS00371,2024-11-01,PRD006,BrightSmile Toothpaste,BrightSmile,Personal Care,Toothpaste,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,200.0,g,105.41,95.05,95.05,False
+OBS00372,2024-12-01,PRD006,BrightSmile Toothpaste,BrightSmile,Personal Care,Toothpaste,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,200.0,g,103.16,92.21,92.21,False
+OBS00373,2025-01-01,PRD006,BrightSmile Toothpaste,BrightSmile,Personal Care,Toothpaste,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,200.0,g,104.93,95.04,95.04,False
+OBS00374,2025-02-01,PRD006,BrightSmile Toothpaste,BrightSmile,Personal Care,Toothpaste,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,200.0,g,105.41,95.32,95.32,False
+OBS00375,2025-03-01,PRD006,BrightSmile Toothpaste,BrightSmile,Personal Care,Toothpaste,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,200.0,g,108.95,95.42,95.42,False
+OBS00376,2025-04-01,PRD006,BrightSmile Toothpaste,BrightSmile,Personal Care,Toothpaste,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,200.0,g,106.0,94.54,94.54,False
+OBS00377,2025-05-01,PRD006,BrightSmile Toothpaste,BrightSmile,Personal Care,Toothpaste,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,200.0,g,103.32,93.13,93.13,False
+OBS00378,2025-06-01,PRD006,BrightSmile Toothpaste,BrightSmile,Personal Care,Toothpaste,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,200.0,g,,,,False
+OBS00379,2024-01-01,PRD006,BrightSmile Toothpaste,BrightSmile,Personal Care,Toothpaste,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,200.0,g,87.16,77.14,77.14,True
+OBS00380,2024-02-01,PRD006,BrightSmile Toothpaste,BrightSmile,Personal Care,Toothpaste,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,200.0,g,90.3,81.29,81.29,True
+OBS00381,2024-03-01,PRD006,BrightSmile Toothpaste,BrightSmile,Personal Care,Toothpaste,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,200.0,g,90.6,79.71,79.71,True
+OBS00382,2024-04-01,PRD006,BrightSmile Toothpaste,BrightSmile,Personal Care,Toothpaste,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,200.0,g,96.6,86.63,86.63,False
+OBS00383,2024-05-01,PRD006,BrightSmile Toothpaste,BrightSmile,Personal Care,Toothpaste,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,200.0,g,94.88,86.02,86.02,False
+OBS00384,2024-06-01,PRD006,BrightSmile Toothpaste,BrightSmile,Personal Care,Toothpaste,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,200.0,g,99.61,88.83,88.83,False
+OBS00385,2024-07-01,PRD006,BrightSmile Toothpaste,BrightSmile,Personal Care,Toothpaste,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,200.0,g,99.4,87.25,87.25,False
+OBS00386,2024-08-01,PRD006,BrightSmile Toothpaste,BrightSmile,Personal Care,Toothpaste,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,200.0,g,98.56,86.63,86.63,False
+OBS00387,2024-09-01,PRD006,BrightSmile Toothpaste,BrightSmile,Personal Care,Toothpaste,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,200.0,g,99.4,87.17,87.17,False
+OBS00388,2024-10-01,PRD006,BrightSmile Toothpaste,BrightSmile,Personal Care,Toothpaste,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,188.29,g,84.5,76.11,76.11,False
+OBS00389,2024-11-01,PRD006,BrightSmile Toothpaste,BrightSmile,Personal Care,Toothpaste,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,188.29,g,85.39,75.16,75.16,False
+OBS00390,2024-12-01,PRD006,BrightSmile Toothpaste,BrightSmile,Personal Care,Toothpaste,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,188.29,g,84.39,73.79,73.79,False
+OBS00391,2025-01-01,PRD006,BrightSmile Toothpaste,BrightSmile,Personal Care,Toothpaste,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,188.29,g,82.93,73.78,73.78,False
+OBS00392,2025-02-01,PRD006,BrightSmile Toothpaste,BrightSmile,Personal Care,Toothpaste,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,,g,86.96,75.82,75.82,False
+OBS00393,2025-03-01,PRD006,BrightSmile Toothpaste,BrightSmile,Personal Care,Toothpaste,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,188.29,g,84.63,76.1,76.1,False
+OBS00394,2025-04-01,PRD006,BrightSmile Toothpaste,BrightSmile,Personal Care,Toothpaste,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,188.29,g,85.44,75.03,75.03,False
+OBS00395,2025-05-01,PRD006,BrightSmile Toothpaste,BrightSmile,Personal Care,Toothpaste,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,188.29,g,83.7,74.36,74.36,False
+OBS00396,2025-06-01,PRD006,BrightSmile Toothpaste,BrightSmile,Personal Care,Toothpaste,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,188.29,g,85.32,74.71,74.71,False
+OBS00397,2024-01-01,PRD006,BrightSmile Toothpaste,BrightSmile,Personal Care,Toothpaste,STR003,ValueZone Retail,Discount,Delhi,200.0,g,93.06,83.61,83.61,False
+OBS00398,2024-02-01,PRD006,BrightSmile Toothpaste,BrightSmile,Personal Care,Toothpaste,STR003,ValueZone Retail,Discount,Delhi,200.0,g,95.3,85.36,85.36,False
+OBS00399,2024-03-01,PRD006,BrightSmile Toothpaste,BrightSmile,Personal Care,Toothpaste,STR003,ValueZone Retail,Discount,Delhi,200.0,g,94.71,83.5,83.5,False
+OBS00400,2024-04-01,PRD006,BrightSmile Toothpaste,BrightSmile,Personal Care,Toothpaste,STR003,ValueZone Retail,Discount,Delhi,200.0,g,93.43,83.09,83.09,False
+OBS00401,2024-05-01,PRD006,BrightSmile Toothpaste,BrightSmile,Personal Care,Toothpaste,STR003,ValueZone Retail,Discount,Delhi,200.0,g,93.09,82.79,82.79,False
+OBS00402,2024-06-01,PRD006,BrightSmile Toothpaste,BrightSmile,Personal Care,Toothpaste,STR003,ValueZone Retail,Discount,Delhi,200.0,g,93.97,85.3,85.3,False
+OBS00403,2024-07-01,PRD006,BrightSmile Toothpaste,BrightSmile,Personal Care,Toothpaste,STR003,ValueZone Retail,Discount,Delhi,200.0,g,95.32,85.06,85.06,False
+OBS00404,2024-08-01,PRD006,BrightSmile Toothpaste,BrightSmile,Personal Care,Toothpaste,STR003,ValueZone Retail,Discount,Delhi,,g,95.71,85.05,85.05,False
+OBS00405,2024-09-01,PRD006,BrightSmile Toothpaste,BrightSmile,Personal Care,Toothpaste,STR003,ValueZone Retail,Discount,Delhi,200.0,g,93.84,83.48,83.48,False
+OBS00406,2024-10-01,PRD006,BrightSmile Toothpaste,BrightSmile,Personal Care,Toothpaste,STR003,ValueZone Retail,Discount,Delhi,169.76,g,87.8,79.76,79.76,True
+OBS00407,2024-11-01,PRD006,BrightSmile Toothpaste,BrightSmile,Personal Care,Toothpaste,STR003,ValueZone Retail,Discount,Delhi,169.76,g,98.66,89.26,89.26,False
+OBS00408,2024-12-01,PRD006,BrightSmile Toothpaste,BrightSmile,Personal Care,Toothpaste,STR003,ValueZone Retail,Discount,Delhi,169.76,g,98.94,86.73,86.73,False
+OBS00409,2025-01-01,PRD006,BrightSmile Toothpaste,BrightSmile,Personal Care,Toothpaste,STR003,ValueZone Retail,Discount,Delhi,169.76,g,98.53,87.33,87.33,False
+OBS00410,2025-02-01,PRD006,BrightSmile Toothpaste,BrightSmile,Personal Care,Toothpaste,STR003,ValueZone Retail,Discount,Delhi,169.76,g,101.81,89.88,89.88,False
+OBS00411,2025-03-01,PRD006,BrightSmile Toothpaste,BrightSmile,Personal Care,Toothpaste,STR003,ValueZone Retail,Discount,Delhi,169.76,g,100.83,89.41,89.41,False
+OBS00412,2025-04-01,PRD006,BrightSmile Toothpaste,BrightSmile,Personal Care,Toothpaste,STR003,ValueZone Retail,Discount,Delhi,169.76,g,85.54,75.08,75.08,True
+OBS00413,2025-05-01,PRD006,BrightSmile Toothpaste,BrightSmile,Personal Care,Toothpaste,STR003,ValueZone Retail,Discount,Delhi,169.76,g,97.41,88.38,88.38,False
+OBS00414,2025-06-01,PRD006,BrightSmile Toothpaste,BrightSmile,Personal Care,Toothpaste,STR003,ValueZone Retail,Discount,Delhi,169.76,g,96.05,87.13,87.13,False
+OBS00415,2024-01-01,PRD006,BrightSmile Toothpaste,BrightSmile,Personal Care,Toothpaste,STR004,FreshChoice Store,Supermarket,Pune,200.0,g,98.04,85.81,85.81,False
+OBS00416,2024-02-01,PRD006,BrightSmile Toothpaste,BrightSmile,Personal Care,Toothpaste,STR004,FreshChoice Store,Supermarket,Pune,200.0,g,96.86,84.89,84.89,False
+OBS00417,2024-03-01,PRD006,BrightSmile Toothpaste,BrightSmile,Personal Care,Toothpaste,STR004,FreshChoice Store,Supermarket,Pune,200.0,g,100.6,88.05,88.05,False
+OBS00418,2024-04-01,PRD006,BrightSmile Toothpaste,BrightSmile,Personal Care,Toothpaste,STR004,FreshChoice Store,Supermarket,Pune,200.0,g,99.34,87.18,87.18,False
+OBS00419,2024-05-01,PRD006,BrightSmile Toothpaste,BrightSmile,Personal Care,Toothpaste,STR004,FreshChoice Store,Supermarket,Pune,200.0,g,89.64,80.64,80.64,True
+OBS00420,2024-06-01,PRD006,BrightSmile Toothpaste,BrightSmile,Personal Care,Toothpaste,STR004,FreshChoice Store,Supermarket,Pune,200.0,g,97.73,85.1,85.1,False
+OBS00421,2024-07-01,PRD006,BrightSmile Toothpaste,BrightSmile,Personal Care,Toothpaste,STR004,FreshChoice Store,Supermarket,Pune,200.0,g,95.54,85.97,85.97,False
+OBS00422,2024-08-01,PRD006,BrightSmile Toothpaste,BrightSmile,Personal Care,Toothpaste,STR004,FreshChoice Store,Supermarket,Pune,200.0,g,97.08,86.75,86.75,False
+OBS00423,2024-09-01,PRD006,BrightSmile Toothpaste,BrightSmile,Personal Care,Toothpaste,STR004,FreshChoice Store,Supermarket,Pune,200.0,g,97.43,87.51,87.51,False
+OBS00424,2024-10-01,PRD006,BrightSmile Toothpaste,BrightSmile,Personal Care,Toothpaste,STR004,FreshChoice Store,Supermarket,Pune,166.64,g,96.71,87.55,87.55,False
+OBS00425,2024-11-01,PRD006,BrightSmile Toothpaste,BrightSmile,Personal Care,Toothpaste,STR004,FreshChoice Store,Supermarket,Pune,166.64,g,97.3,88.1,88.1,False
+OBS00426,2024-12-01,PRD006,BrightSmile Toothpaste,BrightSmile,Personal Care,Toothpaste,STR004,FreshChoice Store,Supermarket,Pune,166.64,g,95.35,86.33,86.33,False
+OBS00427,2025-01-01,PRD006,BrightSmile Toothpaste,BrightSmile,Personal Care,Toothpaste,STR004,FreshChoice Store,Supermarket,Pune,166.64,g,95.48,86.76,86.76,False
+OBS00428,2025-02-01,PRD006,BrightSmile Toothpaste,BrightSmile,Personal Care,Toothpaste,STR004,FreshChoice Store,Supermarket,Pune,166.64,g,99.18,86.27,86.27,False
+OBS00429,2025-03-01,PRD006,BrightSmile Toothpaste,BrightSmile,Personal Care,Toothpaste,STR004,FreshChoice Store,Supermarket,Pune,166.64,g,95.4,85.68,85.68,False
+OBS00430,2025-04-01,PRD006,BrightSmile Toothpaste,BrightSmile,Personal Care,Toothpaste,STR004,FreshChoice Store,Supermarket,Pune,166.64,g,95.63,85.77,85.77,False
+OBS00431,2025-05-01,PRD006,BrightSmile Toothpaste,BrightSmile,Personal Care,Toothpaste,STR004,FreshChoice Store,Supermarket,Pune,166.64,g,98.47,87.55,87.55,False
+OBS00432,2025-06-01,PRD006,BrightSmile Toothpaste,BrightSmile,Personal Care,Toothpaste,STR004,FreshChoice Store,Supermarket,Pune,,g,97.39,86.97,86.97,False
+OBS00433,2024-01-01,PRD007,QuickBrew Tea Bags,QuickBrew,Beverages,Tea,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,50.0,count,62.43,55.13,55.13,False
+OBS00434,2024-02-01,PRD007,QuickBrew Tea Bags,QuickBrew,Beverages,Tea,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,50.0,count,61.31,54.54,54.54,False
+OBS00435,2024-03-01,PRD007,QuickBrew Tea Bags,QuickBrew,Beverages,Tea,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,50.0,count,60.7,53.64,53.64,False
+OBS00436,2024-04-01,PRD007,QuickBrew Tea Bags,QuickBrew,Beverages,Tea,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,50.0,count,63.07,55.36,55.36,False
+OBS00437,2024-05-01,PRD007,QuickBrew Tea Bags,QuickBrew,Beverages,Tea,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,50.0,count,59.94,54.05,54.05,False
+OBS00438,2024-06-01,PRD007,QuickBrew Tea Bags,QuickBrew,Beverages,Tea,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,50.0,count,57.77,50.68,50.68,True
+OBS00439,2024-07-01,PRD007,QuickBrew Tea Bags,QuickBrew,Beverages,Tea,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,50.0,count,56.97,51.47,51.47,True
+OBS00440,2024-08-01,PRD007,QuickBrew Tea Bags,QuickBrew,Beverages,Tea,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,50.0,count,60.32,53.91,53.91,False
+OBS00441,2024-09-01,PRD007,QuickBrew Tea Bags,QuickBrew,Beverages,Tea,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,50.0,count,62.16,54.23,54.23,False
+OBS00442,2024-10-01,PRD007,QuickBrew Tea Bags,QuickBrew,Beverages,Tea,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,46.85,count,50.72,44.9,44.9,False
+OBS00443,2024-11-01,PRD007,QuickBrew Tea Bags,QuickBrew,Beverages,Tea,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,46.85,count,51.54,46.5,46.5,False
+OBS00444,2024-12-01,PRD007,QuickBrew Tea Bags,QuickBrew,Beverages,Tea,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,46.85,count,52.77,45.95,45.95,False
+OBS00445,2025-01-01,PRD007,QuickBrew Tea Bags,QuickBrew,Beverages,Tea,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,46.85,count,50.48,45.44,45.44,False
+OBS00446,2025-02-01,PRD007,QuickBrew Tea Bags,QuickBrew,Beverages,Tea,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,46.85,count,51.68,46.2,46.2,False
+OBS00447,2025-03-01,PRD007,QuickBrew Tea Bags,QuickBrew,Beverages,Tea,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,46.85,count,52.52,45.68,45.68,False
+OBS00448,2025-04-01,PRD007,QuickBrew Tea Bags,QuickBrew,Beverages,Tea,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,46.85,count,52.18,45.71,45.71,False
+OBS00449,2025-05-01,PRD007,QuickBrew Tea Bags,QuickBrew,Beverages,Tea,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,46.85,count,51.99,46.17,46.17,False
+OBS00450,2025-06-01,PRD007,QuickBrew Tea Bags,QuickBrew,Beverages,Tea,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,46.85,count,50.17,45.47,45.47,False
+OBS00451,2024-01-01,PRD007,QuickBrew Tea Bags,QuickBrew,Beverages,Tea,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,50.0,count,61.88,55.83,55.83,False
+OBS00452,2024-02-01,PRD007,QuickBrew Tea Bags,QuickBrew,Beverages,Tea,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,50.0,count,65.2,57.8,57.8,False
+OBS00453,2024-03-01,PRD007,QuickBrew Tea Bags,QuickBrew,Beverages,Tea,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,50.0,count,65.37,57.75,57.75,False
+OBS00454,2024-04-01,PRD007,QuickBrew Tea Bags,QuickBrew,Beverages,Tea,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,50.0,count,57.7,51.54,51.54,True
+OBS00455,2024-05-01,PRD007,QuickBrew Tea Bags,QuickBrew,Beverages,Tea,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,50.0,count,63.07,57.17,57.17,False
+OBS00456,2024-06-01,PRD007,QuickBrew Tea Bags,QuickBrew,Beverages,Tea,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,50.0,count,62.66,55.8,55.8,False
+OBS00457,2024-07-01,PRD007,QuickBrew Tea Bags,QuickBrew,Beverages,Tea,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,50.0,count,63.46,56.17,56.17,False
+OBS00458,2024-08-01,PRD007,QuickBrew Tea Bags,QuickBrew,Beverages,Tea,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,50.0,count,64.41,56.96,56.96,False
+OBS00459,2024-09-01,PRD007,QuickBrew Tea Bags,QuickBrew,Beverages,Tea,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,50.0,count,63.4,57.42,57.42,False
+OBS00460,2024-10-01,PRD007,QuickBrew Tea Bags,QuickBrew,Beverages,Tea,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,39.94,count,62.85,55.84,55.84,False
+OBS00461,2024-11-01,PRD007,QuickBrew Tea Bags,QuickBrew,Beverages,Tea,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,39.94,count,63.97,56.52,56.52,False
+OBS00462,2024-12-01,PRD007,QuickBrew Tea Bags,QuickBrew,Beverages,Tea,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,39.94,count,64.26,57.14,57.14,False
+OBS00463,2025-01-01,PRD007,QuickBrew Tea Bags,QuickBrew,Beverages,Tea,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,39.94,count,62.48,55.89,55.89,False
+OBS00464,2025-02-01,PRD007,QuickBrew Tea Bags,QuickBrew,Beverages,Tea,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,39.94,count,62.56,55.59,55.59,False
+OBS00465,2025-03-01,PRD007,QuickBrew Tea Bags,QuickBrew,Beverages,Tea,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,39.94,count,63.75,56.69,56.69,False
+OBS00466,2025-04-01,PRD007,QuickBrew Tea Bags,QuickBrew,Beverages,Tea,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,39.94,count,58.19,51.64,51.64,True
+OBS00467,2025-05-01,PRD007,QuickBrew Tea Bags,QuickBrew,Beverages,Tea,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,39.94,count,63.09,55.95,55.95,False
+OBS00468,2025-06-01,PRD007,QuickBrew Tea Bags,QuickBrew,Beverages,Tea,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,39.94,count,62.44,55.83,55.83,False
+OBS00469,2024-01-01,PRD007,QuickBrew Tea Bags,QuickBrew,Beverages,Tea,STR003,ValueZone Retail,Discount,Delhi,50.0,count,63.77,56.3,56.3,False
+OBS00470,2024-02-01,PRD007,QuickBrew Tea Bags,QuickBrew,Beverages,Tea,STR003,ValueZone Retail,Discount,Delhi,50.0,count,,,,False
+OBS00471,2024-03-01,PRD007,QuickBrew Tea Bags,QuickBrew,Beverages,Tea,STR003,ValueZone Retail,Discount,Delhi,50.0,count,65.3,57.25,57.25,False
+OBS00472,2024-04-01,PRD007,QuickBrew Tea Bags,QuickBrew,Beverages,Tea,STR003,ValueZone Retail,Discount,Delhi,50.0,count,63.05,55.78,55.78,False
+OBS00473,2024-05-01,PRD007,QuickBrew Tea Bags,QuickBrew,Beverages,Tea,STR003,ValueZone Retail,Discount,Delhi,50.0,count,64.16,56.27,56.27,False
+OBS00474,2024-06-01,PRD007,QuickBrew Tea Bags,QuickBrew,Beverages,Tea,STR003,ValueZone Retail,Discount,Delhi,50.0,count,65.02,56.59,56.59,False
+OBS00475,2024-07-01,PRD007,QuickBrew Tea Bags,QuickBrew,Beverages,Tea,STR003,ValueZone Retail,Discount,Delhi,50.0,count,64.08,55.96,55.96,False
+OBS00476,2024-08-01,PRD007,QuickBrew Tea Bags,QuickBrew,Beverages,Tea,STR003,ValueZone Retail,Discount,Delhi,50.0,count,63.02,57.14,57.14,False
+OBS00477,2024-09-01,PRD007,QuickBrew Tea Bags,QuickBrew,Beverages,Tea,STR003,ValueZone Retail,Discount,Delhi,50.0,count,61.93,55.93,55.93,False
+OBS00478,2024-10-01,PRD007,QuickBrew Tea Bags,QuickBrew,Beverages,Tea,STR003,ValueZone Retail,Discount,Delhi,41.25,count,63.21,55.86,55.86,False
+OBS00479,2024-11-01,PRD007,QuickBrew Tea Bags,QuickBrew,Beverages,Tea,STR003,ValueZone Retail,Discount,Delhi,41.25,count,64.57,56.72,56.72,False
+OBS00480,2024-12-01,PRD007,QuickBrew Tea Bags,QuickBrew,Beverages,Tea,STR003,ValueZone Retail,Discount,Delhi,41.25,count,63.11,56.21,56.21,False
+OBS00481,2025-01-01,PRD007,QuickBrew Tea Bags,QuickBrew,Beverages,Tea,STR003,ValueZone Retail,Discount,Delhi,41.25,count,62.31,56.4,56.4,False
+OBS00482,2025-02-01,PRD007,QuickBrew Tea Bags,QuickBrew,Beverages,Tea,STR003,ValueZone Retail,Discount,Delhi,41.25,count,65.53,57.5,57.5,False
+OBS00483,2025-03-01,PRD007,QuickBrew Tea Bags,QuickBrew,Beverages,Tea,STR003,ValueZone Retail,Discount,Delhi,41.25,count,62.73,56.2,56.2,False
+OBS00484,2025-04-01,PRD007,QuickBrew Tea Bags,QuickBrew,Beverages,Tea,STR003,ValueZone Retail,Discount,Delhi,41.25,count,63.74,55.94,55.94,False
+OBS00485,2025-05-01,PRD007,QuickBrew Tea Bags,QuickBrew,Beverages,Tea,STR003,ValueZone Retail,Discount,Delhi,41.25,count,65.45,57.32,57.32,False
+OBS00486,2025-06-01,PRD007,QuickBrew Tea Bags,QuickBrew,Beverages,Tea,STR003,ValueZone Retail,Discount,Delhi,41.25,count,63.62,55.34,55.34,False
+OBS00487,2024-01-01,PRD007,QuickBrew Tea Bags,QuickBrew,Beverages,Tea,STR004,FreshChoice Store,Supermarket,Pune,50.0,count,61.65,53.77,53.77,False
+OBS00488,2024-02-01,PRD007,QuickBrew Tea Bags,QuickBrew,Beverages,Tea,STR004,FreshChoice Store,Supermarket,Pune,50.0,count,60.56,52.88,52.88,False
+OBS00489,2024-03-01,PRD007,QuickBrew Tea Bags,QuickBrew,Beverages,Tea,STR004,FreshChoice Store,Supermarket,Pune,50.0,count,58.53,52.65,52.65,False
+OBS00490,2024-04-01,PRD007,QuickBrew Tea Bags,QuickBrew,Beverages,Tea,STR004,FreshChoice Store,Supermarket,Pune,50.0,count,,,,False
+OBS00491,2024-05-01,PRD007,QuickBrew Tea Bags,QuickBrew,Beverages,Tea,STR004,FreshChoice Store,Supermarket,Pune,,count,59.67,52.58,52.58,False
+OBS00492,2024-06-01,PRD007,QuickBrew Tea Bags,QuickBrew,Beverages,Tea,STR004,FreshChoice Store,Supermarket,Pune,50.0,count,59.63,54.04,54.04,False
+OBS00493,2024-07-01,PRD007,QuickBrew Tea Bags,QuickBrew,Beverages,Tea,STR004,FreshChoice Store,Supermarket,Pune,50.0,count,60.76,53.11,53.11,False
+OBS00494,2024-08-01,PRD007,QuickBrew Tea Bags,QuickBrew,Beverages,Tea,STR004,FreshChoice Store,Supermarket,Pune,50.0,count,60.46,52.59,52.59,False
+OBS00495,2024-09-01,PRD007,QuickBrew Tea Bags,QuickBrew,Beverages,Tea,STR004,FreshChoice Store,Supermarket,Pune,50.0,count,,,,False
+OBS00496,2024-10-01,PRD007,QuickBrew Tea Bags,QuickBrew,Beverages,Tea,STR004,FreshChoice Store,Supermarket,Pune,50.0,count,59.65,53.23,53.23,False
+OBS00497,2024-11-01,PRD007,QuickBrew Tea Bags,QuickBrew,Beverages,Tea,STR004,FreshChoice Store,Supermarket,Pune,50.0,count,61.16,53.76,53.76,False
+OBS00498,2024-12-01,PRD007,QuickBrew Tea Bags,QuickBrew,Beverages,Tea,STR004,FreshChoice Store,Supermarket,Pune,50.0,count,59.28,53.55,53.55,False
+OBS00499,2025-01-01,PRD007,QuickBrew Tea Bags,QuickBrew,Beverages,Tea,STR004,FreshChoice Store,Supermarket,Pune,50.0,count,59.78,52.89,52.89,False
+OBS00500,2025-02-01,PRD007,QuickBrew Tea Bags,QuickBrew,Beverages,Tea,STR004,FreshChoice Store,Supermarket,Pune,50.0,count,60.17,53.96,53.96,False
+OBS00501,2025-03-01,PRD007,QuickBrew Tea Bags,QuickBrew,Beverages,Tea,STR004,FreshChoice Store,Supermarket,Pune,50.0,count,58.89,53.4,53.4,False
+OBS00502,2025-04-01,PRD007,QuickBrew Tea Bags,QuickBrew,Beverages,Tea,STR004,FreshChoice Store,Supermarket,Pune,50.0,count,60.99,54.21,54.21,False
+OBS00503,2025-05-01,PRD007,QuickBrew Tea Bags,QuickBrew,Beverages,Tea,STR004,FreshChoice Store,Supermarket,Pune,50.0,count,61.42,53.56,53.56,False
+OBS00504,2025-06-01,PRD007,QuickBrew Tea Bags,QuickBrew,Beverages,Tea,STR004,FreshChoice Store,Supermarket,Pune,50.0,count,59.63,52.58,52.58,False
+OBS00505,2024-01-01,PRD008,NaturalPure Honey,NaturalPure,Pantry Staples,Condiments,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,500.0,g,179.76,162.97,162.97,True
+OBS00506,2024-02-01,PRD008,NaturalPure Honey,NaturalPure,Pantry Staples,Condiments,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,500.0,g,213.35,190.36,190.36,False
+OBS00507,2024-03-01,PRD008,NaturalPure Honey,NaturalPure,Pantry Staples,Condiments,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,500.0,g,211.3,189.7,189.7,False
+OBS00508,2024-04-01,PRD008,NaturalPure Honey,NaturalPure,Pantry Staples,Condiments,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,500.0,g,210.43,186.75,186.75,False
+OBS00509,2024-05-01,PRD008,NaturalPure Honey,NaturalPure,Pantry Staples,Condiments,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,500.0,g,206.71,187.36,187.36,False
+OBS00510,2024-06-01,PRD008,NaturalPure Honey,NaturalPure,Pantry Staples,Condiments,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,500.0,g,209.46,189.68,189.68,False
+OBS00511,2024-07-01,PRD008,NaturalPure Honey,NaturalPure,Pantry Staples,Condiments,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,500.0,g,213.42,187.69,187.69,False
+OBS00512,2024-08-01,PRD008,NaturalPure Honey,NaturalPure,Pantry Staples,Condiments,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,500.0,g,210.55,189.99,189.99,False
+OBS00513,2024-09-01,PRD008,NaturalPure Honey,NaturalPure,Pantry Staples,Condiments,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,500.0,g,212.35,191.59,191.59,False
+OBS00514,2024-10-01,PRD008,NaturalPure Honey,NaturalPure,Pantry Staples,Condiments,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,500.0,g,211.06,185.37,185.37,False
+OBS00515,2024-11-01,PRD008,NaturalPure Honey,NaturalPure,Pantry Staples,Condiments,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,500.0,g,209.68,184.64,184.64,False
+OBS00516,2024-12-01,PRD008,NaturalPure Honey,NaturalPure,Pantry Staples,Condiments,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,500.0,g,190.73,169.04,169.04,True
+OBS00517,2025-01-01,PRD008,NaturalPure Honey,NaturalPure,Pantry Staples,Condiments,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,500.0,g,212.67,187.18,187.18,False
+OBS00518,2025-02-01,PRD008,NaturalPure Honey,NaturalPure,Pantry Staples,Condiments,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,500.0,g,207.03,186.14,186.14,False
+OBS00519,2025-03-01,PRD008,NaturalPure Honey,NaturalPure,Pantry Staples,Condiments,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,500.0,g,214.82,187.97,187.97,False
+OBS00520,2025-04-01,PRD008,NaturalPure Honey,NaturalPure,Pantry Staples,Condiments,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,500.0,g,210.47,188.58,188.58,False
+OBS00521,2025-05-01,PRD008,NaturalPure Honey,NaturalPure,Pantry Staples,Condiments,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,500.0,g,209.8,187.55,187.55,False
+OBS00522,2025-06-01,PRD008,NaturalPure Honey,NaturalPure,Pantry Staples,Condiments,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,500.0,g,216.25,188.2,188.2,False
+OBS00523,2024-01-01,PRD008,NaturalPure Honey,NaturalPure,Pantry Staples,Condiments,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,500.0,g,193.96,172.0,172.0,False
+OBS00524,2024-02-01,PRD008,NaturalPure Honey,NaturalPure,Pantry Staples,Condiments,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,500.0,g,190.99,168.85,168.85,False
+OBS00525,2024-03-01,PRD008,NaturalPure Honey,NaturalPure,Pantry Staples,Condiments,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,500.0,g,190.87,171.99,171.99,False
+OBS00526,2024-04-01,PRD008,NaturalPure Honey,NaturalPure,Pantry Staples,Condiments,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,,g,196.09,175.0,175.0,False
+OBS00527,2024-05-01,PRD008,NaturalPure Honey,NaturalPure,Pantry Staples,Condiments,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,500.0,g,195.54,170.4,170.4,False
+OBS00528,2024-06-01,PRD008,NaturalPure Honey,NaturalPure,Pantry Staples,Condiments,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,500.0,g,186.56,168.81,168.81,False
+OBS00529,2024-07-01,PRD008,NaturalPure Honey,NaturalPure,Pantry Staples,Condiments,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,500.0,g,198.29,172.45,172.45,False
+OBS00530,2024-08-01,PRD008,NaturalPure Honey,NaturalPure,Pantry Staples,Condiments,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,500.0,g,195.58,173.7,173.7,False
+OBS00531,2024-09-01,PRD008,NaturalPure Honey,NaturalPure,Pantry Staples,Condiments,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,500.0,g,191.82,173.62,173.62,False
+OBS00532,2024-10-01,PRD008,NaturalPure Honey,NaturalPure,Pantry Staples,Condiments,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,500.0,g,190.38,169.72,169.72,False
+OBS00533,2024-11-01,PRD008,NaturalPure Honey,NaturalPure,Pantry Staples,Condiments,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,500.0,g,200.01,175.44,175.44,False
+OBS00534,2024-12-01,PRD008,NaturalPure Honey,NaturalPure,Pantry Staples,Condiments,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,500.0,g,191.63,173.62,173.62,False
+OBS00535,2025-01-01,PRD008,NaturalPure Honey,NaturalPure,Pantry Staples,Condiments,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,500.0,g,188.61,170.19,170.19,False
+OBS00536,2025-02-01,PRD008,NaturalPure Honey,NaturalPure,Pantry Staples,Condiments,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,500.0,g,190.99,172.01,172.01,False
+OBS00537,2025-03-01,PRD008,NaturalPure Honey,NaturalPure,Pantry Staples,Condiments,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,500.0,g,193.88,170.92,170.92,False
+OBS00538,2025-04-01,PRD008,NaturalPure Honey,NaturalPure,Pantry Staples,Condiments,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,500.0,g,194.8,174.49,174.49,False
+OBS00539,2025-05-01,PRD008,NaturalPure Honey,NaturalPure,Pantry Staples,Condiments,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,500.0,g,192.1,169.42,169.42,False
+OBS00540,2025-06-01,PRD008,NaturalPure Honey,NaturalPure,Pantry Staples,Condiments,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,500.0,g,,,,False
+OBS00541,2024-01-01,PRD008,NaturalPure Honey,NaturalPure,Pantry Staples,Condiments,STR003,ValueZone Retail,Discount,Delhi,500.0,g,200.61,181.37,181.37,False
+OBS00542,2024-02-01,PRD008,NaturalPure Honey,NaturalPure,Pantry Staples,Condiments,STR003,ValueZone Retail,Discount,Delhi,500.0,g,199.18,177.83,177.83,False
+OBS00543,2024-03-01,PRD008,NaturalPure Honey,NaturalPure,Pantry Staples,Condiments,STR003,ValueZone Retail,Discount,Delhi,500.0,g,208.96,182.36,182.36,False
+OBS00544,2024-04-01,PRD008,NaturalPure Honey,NaturalPure,Pantry Staples,Condiments,STR003,ValueZone Retail,Discount,Delhi,500.0,g,202.92,177.93,177.93,False
+OBS00545,2024-05-01,PRD008,NaturalPure Honey,NaturalPure,Pantry Staples,Condiments,STR003,ValueZone Retail,Discount,Delhi,500.0,g,204.25,178.05,178.05,False
+OBS00546,2024-06-01,PRD008,NaturalPure Honey,NaturalPure,Pantry Staples,Condiments,STR003,ValueZone Retail,Discount,Delhi,500.0,g,199.94,177.75,177.75,False
+OBS00547,2024-07-01,PRD008,NaturalPure Honey,NaturalPure,Pantry Staples,Condiments,STR003,ValueZone Retail,Discount,Delhi,500.0,g,200.65,180.16,180.16,False
+OBS00548,2024-08-01,PRD008,NaturalPure Honey,NaturalPure,Pantry Staples,Condiments,STR003,ValueZone Retail,Discount,Delhi,500.0,g,204.52,180.62,180.62,False
+OBS00549,2024-09-01,PRD008,NaturalPure Honey,NaturalPure,Pantry Staples,Condiments,STR003,ValueZone Retail,Discount,Delhi,500.0,g,202.57,181.0,181.0,False
+OBS00550,2024-10-01,PRD008,NaturalPure Honey,NaturalPure,Pantry Staples,Condiments,STR003,ValueZone Retail,Discount,Delhi,500.0,g,207.43,180.42,180.42,False
+OBS00551,2024-11-01,PRD008,NaturalPure Honey,NaturalPure,Pantry Staples,Condiments,STR003,ValueZone Retail,Discount,Delhi,500.0,g,183.46,161.06,161.06,True
+OBS00552,2024-12-01,PRD008,NaturalPure Honey,NaturalPure,Pantry Staples,Condiments,STR003,ValueZone Retail,Discount,Delhi,500.0,g,198.1,179.88,179.88,False
+OBS00553,2025-01-01,PRD008,NaturalPure Honey,NaturalPure,Pantry Staples,Condiments,STR003,ValueZone Retail,Discount,Delhi,500.0,g,190.09,169.18,169.18,True
+OBS00554,2025-02-01,PRD008,NaturalPure Honey,NaturalPure,Pantry Staples,Condiments,STR003,ValueZone Retail,Discount,Delhi,500.0,g,200.2,179.97,179.97,False
+OBS00555,2025-03-01,PRD008,NaturalPure Honey,NaturalPure,Pantry Staples,Condiments,STR003,ValueZone Retail,Discount,Delhi,500.0,g,203.89,179.13,179.13,False
+OBS00556,2025-04-01,PRD008,NaturalPure Honey,NaturalPure,Pantry Staples,Condiments,STR003,ValueZone Retail,Discount,Delhi,500.0,g,211.29,184.25,184.25,False
+OBS00557,2025-05-01,PRD008,NaturalPure Honey,NaturalPure,Pantry Staples,Condiments,STR003,ValueZone Retail,Discount,Delhi,500.0,g,209.83,184.57,184.57,False
+OBS00558,2025-06-01,PRD008,NaturalPure Honey,NaturalPure,Pantry Staples,Condiments,STR003,ValueZone Retail,Discount,Delhi,500.0,g,203.09,179.98,179.98,False
+OBS00559,2024-01-01,PRD008,NaturalPure Honey,NaturalPure,Pantry Staples,Condiments,STR004,FreshChoice Store,Supermarket,Pune,500.0,g,199.53,178.88,178.88,False
+OBS00560,2024-02-01,PRD008,NaturalPure Honey,NaturalPure,Pantry Staples,Condiments,STR004,FreshChoice Store,Supermarket,Pune,500.0,g,203.94,181.07,181.07,False
+OBS00561,2024-03-01,PRD008,NaturalPure Honey,NaturalPure,Pantry Staples,Condiments,STR004,FreshChoice Store,Supermarket,Pune,500.0,g,201.63,177.52,177.52,False
+OBS00562,2024-04-01,PRD008,NaturalPure Honey,NaturalPure,Pantry Staples,Condiments,STR004,FreshChoice Store,Supermarket,Pune,,g,207.99,184.17,184.17,False
+OBS00563,2024-05-01,PRD008,NaturalPure Honey,NaturalPure,Pantry Staples,Condiments,STR004,FreshChoice Store,Supermarket,Pune,500.0,g,211.42,184.16,184.16,False
+OBS00564,2024-06-01,PRD008,NaturalPure Honey,NaturalPure,Pantry Staples,Condiments,STR004,FreshChoice Store,Supermarket,Pune,500.0,g,200.96,180.22,180.22,False
+OBS00565,2024-07-01,PRD008,NaturalPure Honey,NaturalPure,Pantry Staples,Condiments,STR004,FreshChoice Store,Supermarket,Pune,500.0,g,204.93,178.5,178.5,False
+OBS00566,2024-08-01,PRD008,NaturalPure Honey,NaturalPure,Pantry Staples,Condiments,STR004,FreshChoice Store,Supermarket,Pune,500.0,g,208.9,182.22,182.22,False
+OBS00567,2024-09-01,PRD008,NaturalPure Honey,NaturalPure,Pantry Staples,Condiments,STR004,FreshChoice Store,Supermarket,Pune,500.0,g,204.35,183.22,183.22,False
+OBS00568,2024-10-01,PRD008,NaturalPure Honey,NaturalPure,Pantry Staples,Condiments,STR004,FreshChoice Store,Supermarket,Pune,434.42,g,223.35,194.26,194.26,False
+OBS00569,2024-11-01,PRD008,NaturalPure Honey,NaturalPure,Pantry Staples,Condiments,STR004,FreshChoice Store,Supermarket,Pune,434.42,g,198.3,178.48,178.48,True
+OBS00570,2024-12-01,PRD008,NaturalPure Honey,NaturalPure,Pantry Staples,Condiments,STR004,FreshChoice Store,Supermarket,Pune,434.42,g,214.6,193.0,193.0,False
+OBS00571,2025-01-01,PRD008,NaturalPure Honey,NaturalPure,Pantry Staples,Condiments,STR004,FreshChoice Store,Supermarket,Pune,434.42,g,222.79,196.21,196.21,False
+OBS00572,2025-02-01,PRD008,NaturalPure Honey,NaturalPure,Pantry Staples,Condiments,STR004,FreshChoice Store,Supermarket,Pune,434.42,g,215.34,193.57,193.57,False
+OBS00573,2025-03-01,PRD008,NaturalPure Honey,NaturalPure,Pantry Staples,Condiments,STR004,FreshChoice Store,Supermarket,Pune,,g,211.74,189.17,189.17,False
+OBS00574,2025-04-01,PRD008,NaturalPure Honey,NaturalPure,Pantry Staples,Condiments,STR004,FreshChoice Store,Supermarket,Pune,434.42,g,217.4,194.29,194.29,False
+OBS00575,2025-05-01,PRD008,NaturalPure Honey,NaturalPure,Pantry Staples,Condiments,STR004,FreshChoice Store,Supermarket,Pune,434.42,g,218.42,192.85,192.85,False
+OBS00576,2025-06-01,PRD008,NaturalPure Honey,NaturalPure,Pantry Staples,Condiments,STR004,FreshChoice Store,Supermarket,Pune,434.42,g,216.19,193.94,193.94,False
+OBS00577,2024-01-01,PRD009,SwiftClean Dish Soap,SwiftClean,Household,Cleaning,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,750.0,ml,68.92,62.44,62.44,False
+OBS00578,2024-02-01,PRD009,SwiftClean Dish Soap,SwiftClean,Household,Cleaning,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,750.0,ml,73.91,64.57,64.57,False
+OBS00579,2024-03-01,PRD009,SwiftClean Dish Soap,SwiftClean,Household,Cleaning,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,750.0,ml,71.75,63.97,63.97,False
+OBS00580,2024-04-01,PRD009,SwiftClean Dish Soap,SwiftClean,Household,Cleaning,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,750.0,ml,70.27,62.31,62.31,False
+OBS00581,2024-05-01,PRD009,SwiftClean Dish Soap,SwiftClean,Household,Cleaning,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,750.0,ml,71.29,64.53,64.53,False
+OBS00582,2024-06-01,PRD009,SwiftClean Dish Soap,SwiftClean,Household,Cleaning,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,750.0,ml,69.51,63.18,63.18,False
+OBS00583,2024-07-01,PRD009,SwiftClean Dish Soap,SwiftClean,Household,Cleaning,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,750.0,ml,68.94,62.4,62.4,False
+OBS00584,2024-08-01,PRD009,SwiftClean Dish Soap,SwiftClean,Household,Cleaning,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,750.0,ml,69.34,62.7,62.7,False
+OBS00585,2024-09-01,PRD009,SwiftClean Dish Soap,SwiftClean,Household,Cleaning,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,750.0,ml,72.65,64.17,64.17,False
+OBS00586,2024-10-01,PRD009,SwiftClean Dish Soap,SwiftClean,Household,Cleaning,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,750.0,ml,79.78,71.1,71.1,False
+OBS00587,2024-11-01,PRD009,SwiftClean Dish Soap,SwiftClean,Household,Cleaning,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,750.0,ml,80.34,70.8,70.8,False
+OBS00588,2024-12-01,PRD009,SwiftClean Dish Soap,SwiftClean,Household,Cleaning,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,750.0,ml,80.01,70.32,70.32,False
+OBS00589,2025-01-01,PRD009,SwiftClean Dish Soap,SwiftClean,Household,Cleaning,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,750.0,ml,71.27,62.83,62.83,True
+OBS00590,2025-02-01,PRD009,SwiftClean Dish Soap,SwiftClean,Household,Cleaning,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,750.0,ml,81.43,72.72,72.72,False
+OBS00591,2025-03-01,PRD009,SwiftClean Dish Soap,SwiftClean,Household,Cleaning,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,750.0,ml,75.56,65.75,65.75,True
+OBS00592,2025-04-01,PRD009,SwiftClean Dish Soap,SwiftClean,Household,Cleaning,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,750.0,ml,78.1,70.47,70.47,False
+OBS00593,2025-05-01,PRD009,SwiftClean Dish Soap,SwiftClean,Household,Cleaning,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,750.0,ml,80.13,70.65,70.65,False
+OBS00594,2025-06-01,PRD009,SwiftClean Dish Soap,SwiftClean,Household,Cleaning,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,750.0,ml,78.81,70.62,70.62,False
+OBS00595,2024-01-01,PRD009,SwiftClean Dish Soap,SwiftClean,Household,Cleaning,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,750.0,ml,71.57,62.46,62.46,False
+OBS00596,2024-02-01,PRD009,SwiftClean Dish Soap,SwiftClean,Household,Cleaning,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,750.0,ml,67.55,61.1,61.1,False
+OBS00597,2024-03-01,PRD009,SwiftClean Dish Soap,SwiftClean,Household,Cleaning,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,750.0,ml,67.89,61.44,61.44,False
+OBS00598,2024-04-01,PRD009,SwiftClean Dish Soap,SwiftClean,Household,Cleaning,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,750.0,ml,70.16,61.33,61.33,False
+OBS00599,2024-05-01,PRD009,SwiftClean Dish Soap,SwiftClean,Household,Cleaning,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,750.0,ml,71.08,63.26,63.26,False
+OBS00600,2024-06-01,PRD009,SwiftClean Dish Soap,SwiftClean,Household,Cleaning,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,750.0,ml,68.88,61.5,61.5,False
+OBS00601,2024-07-01,PRD009,SwiftClean Dish Soap,SwiftClean,Household,Cleaning,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,750.0,ml,69.74,62.06,62.06,False
+OBS00602,2024-08-01,PRD009,SwiftClean Dish Soap,SwiftClean,Household,Cleaning,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,750.0,ml,68.87,61.74,61.74,False
+OBS00603,2024-09-01,PRD009,SwiftClean Dish Soap,SwiftClean,Household,Cleaning,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,750.0,ml,70.21,63.17,63.17,False
+OBS00604,2024-10-01,PRD009,SwiftClean Dish Soap,SwiftClean,Household,Cleaning,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,616.55,ml,71.12,62.92,62.92,False
+OBS00605,2024-11-01,PRD009,SwiftClean Dish Soap,SwiftClean,Household,Cleaning,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,616.55,ml,68.91,61.29,61.29,False
+OBS00606,2024-12-01,PRD009,SwiftClean Dish Soap,SwiftClean,Household,Cleaning,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,616.55,ml,68.8,62.36,62.36,False
+OBS00607,2025-01-01,PRD009,SwiftClean Dish Soap,SwiftClean,Household,Cleaning,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,616.55,ml,70.91,62.84,62.84,False
+OBS00608,2025-02-01,PRD009,SwiftClean Dish Soap,SwiftClean,Household,Cleaning,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,616.55,ml,67.75,61.5,61.5,False
+OBS00609,2025-03-01,PRD009,SwiftClean Dish Soap,SwiftClean,Household,Cleaning,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,616.55,ml,68.74,61.2,61.2,False
+OBS00610,2025-04-01,PRD009,SwiftClean Dish Soap,SwiftClean,Household,Cleaning,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,616.55,ml,69.78,62.06,62.06,False
+OBS00611,2025-05-01,PRD009,SwiftClean Dish Soap,SwiftClean,Household,Cleaning,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,616.55,ml,69.47,62.18,62.18,False
+OBS00612,2025-06-01,PRD009,SwiftClean Dish Soap,SwiftClean,Household,Cleaning,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,616.55,ml,69.56,63.16,63.16,False
+OBS00613,2024-01-01,PRD009,SwiftClean Dish Soap,SwiftClean,Household,Cleaning,STR003,ValueZone Retail,Discount,Delhi,750.0,ml,71.42,62.99,62.99,False
+OBS00614,2024-02-01,PRD009,SwiftClean Dish Soap,SwiftClean,Household,Cleaning,STR003,ValueZone Retail,Discount,Delhi,750.0,ml,,,,False
+OBS00615,2024-03-01,PRD009,SwiftClean Dish Soap,SwiftClean,Household,Cleaning,STR003,ValueZone Retail,Discount,Delhi,750.0,ml,65.75,59.75,59.75,True
+OBS00616,2024-04-01,PRD009,SwiftClean Dish Soap,SwiftClean,Household,Cleaning,STR003,ValueZone Retail,Discount,Delhi,750.0,ml,70.4,62.19,62.19,False
+OBS00617,2024-05-01,PRD009,SwiftClean Dish Soap,SwiftClean,Household,Cleaning,STR003,ValueZone Retail,Discount,Delhi,750.0,ml,70.34,62.62,62.62,False
+OBS00618,2024-06-01,PRD009,SwiftClean Dish Soap,SwiftClean,Household,Cleaning,STR003,ValueZone Retail,Discount,Delhi,750.0,ml,71.2,63.25,63.25,False
+OBS00619,2024-07-01,PRD009,SwiftClean Dish Soap,SwiftClean,Household,Cleaning,STR003,ValueZone Retail,Discount,Delhi,750.0,ml,71.46,63.22,63.22,False
+OBS00620,2024-08-01,PRD009,SwiftClean Dish Soap,SwiftClean,Household,Cleaning,STR003,ValueZone Retail,Discount,Delhi,750.0,ml,70.53,62.3,62.3,False
+OBS00621,2024-09-01,PRD009,SwiftClean Dish Soap,SwiftClean,Household,Cleaning,STR003,ValueZone Retail,Discount,Delhi,750.0,ml,71.04,63.72,63.72,False
+OBS00622,2024-10-01,PRD009,SwiftClean Dish Soap,SwiftClean,Household,Cleaning,STR003,ValueZone Retail,Discount,Delhi,600.74,ml,71.73,63.48,63.48,False
+OBS00623,2024-11-01,PRD009,SwiftClean Dish Soap,SwiftClean,Household,Cleaning,STR003,ValueZone Retail,Discount,Delhi,600.74,ml,72.69,63.21,63.21,False
+OBS00624,2024-12-01,PRD009,SwiftClean Dish Soap,SwiftClean,Household,Cleaning,STR003,ValueZone Retail,Discount,Delhi,600.74,ml,70.63,62.2,62.2,False
+OBS00625,2025-01-01,PRD009,SwiftClean Dish Soap,SwiftClean,Household,Cleaning,STR003,ValueZone Retail,Discount,Delhi,600.74,ml,70.97,62.99,62.99,False
+OBS00626,2025-02-01,PRD009,SwiftClean Dish Soap,SwiftClean,Household,Cleaning,STR003,ValueZone Retail,Discount,Delhi,600.74,ml,72.56,63.52,63.52,False
+OBS00627,2025-03-01,PRD009,SwiftClean Dish Soap,SwiftClean,Household,Cleaning,STR003,ValueZone Retail,Discount,Delhi,600.74,ml,70.44,63.66,63.66,False
+OBS00628,2025-04-01,PRD009,SwiftClean Dish Soap,SwiftClean,Household,Cleaning,STR003,ValueZone Retail,Discount,Delhi,600.74,ml,70.54,62.2,62.2,False
+OBS00629,2025-05-01,PRD009,SwiftClean Dish Soap,SwiftClean,Household,Cleaning,STR003,ValueZone Retail,Discount,Delhi,600.74,ml,69.59,62.4,62.4,False
+OBS00630,2025-06-01,PRD009,SwiftClean Dish Soap,SwiftClean,Household,Cleaning,STR003,ValueZone Retail,Discount,Delhi,600.74,ml,72.59,63.53,63.53,False
+OBS00631,2024-01-01,PRD009,SwiftClean Dish Soap,SwiftClean,Household,Cleaning,STR004,FreshChoice Store,Supermarket,Pune,750.0,ml,69.28,62.43,62.43,False
+OBS00632,2024-02-01,PRD009,SwiftClean Dish Soap,SwiftClean,Household,Cleaning,STR004,FreshChoice Store,Supermarket,Pune,750.0,ml,69.93,61.15,61.15,False
+OBS00633,2024-03-01,PRD009,SwiftClean Dish Soap,SwiftClean,Household,Cleaning,STR004,FreshChoice Store,Supermarket,Pune,750.0,ml,70.09,61.23,61.23,False
+OBS00634,2024-04-01,PRD009,SwiftClean Dish Soap,SwiftClean,Household,Cleaning,STR004,FreshChoice Store,Supermarket,Pune,750.0,ml,69.89,63.31,63.31,False
+OBS00635,2024-05-01,PRD009,SwiftClean Dish Soap,SwiftClean,Household,Cleaning,STR004,FreshChoice Store,Supermarket,Pune,750.0,ml,69.25,61.68,61.68,False
+OBS00636,2024-06-01,PRD009,SwiftClean Dish Soap,SwiftClean,Household,Cleaning,STR004,FreshChoice Store,Supermarket,Pune,750.0,ml,69.92,61.38,61.38,False
+OBS00637,2024-07-01,PRD009,SwiftClean Dish Soap,SwiftClean,Household,Cleaning,STR004,FreshChoice Store,Supermarket,Pune,750.0,ml,70.42,62.79,62.79,False
+OBS00638,2024-08-01,PRD009,SwiftClean Dish Soap,SwiftClean,Household,Cleaning,STR004,FreshChoice Store,Supermarket,Pune,750.0,ml,64.15,56.05,56.05,True
+OBS00639,2024-09-01,PRD009,SwiftClean Dish Soap,SwiftClean,Household,Cleaning,STR004,FreshChoice Store,Supermarket,Pune,,ml,,,,False
+OBS00640,2024-10-01,PRD009,SwiftClean Dish Soap,SwiftClean,Household,Cleaning,STR004,FreshChoice Store,Supermarket,Pune,750.0,ml,69.27,62.68,62.68,False
+OBS00641,2024-11-01,PRD009,SwiftClean Dish Soap,SwiftClean,Household,Cleaning,STR004,FreshChoice Store,Supermarket,Pune,750.0,ml,71.26,62.11,62.11,False
+OBS00642,2024-12-01,PRD009,SwiftClean Dish Soap,SwiftClean,Household,Cleaning,STR004,FreshChoice Store,Supermarket,Pune,750.0,ml,70.32,61.99,61.99,False
+OBS00643,2025-01-01,PRD009,SwiftClean Dish Soap,SwiftClean,Household,Cleaning,STR004,FreshChoice Store,Supermarket,Pune,750.0,ml,67.81,61.19,61.19,False
+OBS00644,2025-02-01,PRD009,SwiftClean Dish Soap,SwiftClean,Household,Cleaning,STR004,FreshChoice Store,Supermarket,Pune,750.0,ml,,,,False
+OBS00645,2025-03-01,PRD009,SwiftClean Dish Soap,SwiftClean,Household,Cleaning,STR004,FreshChoice Store,Supermarket,Pune,750.0,ml,,,,False
+OBS00646,2025-04-01,PRD009,SwiftClean Dish Soap,SwiftClean,Household,Cleaning,STR004,FreshChoice Store,Supermarket,Pune,750.0,ml,69.24,61.16,61.16,False
+OBS00647,2025-05-01,PRD009,SwiftClean Dish Soap,SwiftClean,Household,Cleaning,STR004,FreshChoice Store,Supermarket,Pune,750.0,ml,69.39,62.77,62.77,False
+OBS00648,2025-06-01,PRD009,SwiftClean Dish Soap,SwiftClean,Household,Cleaning,STR004,FreshChoice Store,Supermarket,Pune,750.0,ml,60.33,54.22,54.22,True
+OBS00649,2024-01-01,PRD010,TasteKing Tomato Sauce,TasteKing,Pantry Staples,Sauces,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,500.0,g,54.26,47.97,47.97,True
+OBS00650,2024-02-01,PRD010,TasteKing Tomato Sauce,TasteKing,Pantry Staples,Sauces,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,500.0,g,60.85,53.81,53.81,False
+OBS00651,2024-03-01,PRD010,TasteKing Tomato Sauce,TasteKing,Pantry Staples,Sauces,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,500.0,g,60.27,52.92,52.92,False
+OBS00652,2024-04-01,PRD010,TasteKing Tomato Sauce,TasteKing,Pantry Staples,Sauces,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,500.0,g,59.93,54.09,54.09,False
+OBS00653,2024-05-01,PRD010,TasteKing Tomato Sauce,TasteKing,Pantry Staples,Sauces,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,500.0,g,59.46,53.48,53.48,False
+OBS00654,2024-06-01,PRD010,TasteKing Tomato Sauce,TasteKing,Pantry Staples,Sauces,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,500.0,g,58.87,52.34,52.34,False
+OBS00655,2024-07-01,PRD010,TasteKing Tomato Sauce,TasteKing,Pantry Staples,Sauces,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,500.0,g,62.23,54.34,54.34,False
+OBS00656,2024-08-01,PRD010,TasteKing Tomato Sauce,TasteKing,Pantry Staples,Sauces,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,500.0,g,59.19,53.69,53.69,False
+OBS00657,2024-09-01,PRD010,TasteKing Tomato Sauce,TasteKing,Pantry Staples,Sauces,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,500.0,g,61.28,54.05,54.05,False
+OBS00658,2024-10-01,PRD010,TasteKing Tomato Sauce,TasteKing,Pantry Staples,Sauces,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,421.3,g,,,,False
+OBS00659,2024-11-01,PRD010,TasteKing Tomato Sauce,TasteKing,Pantry Staples,Sauces,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,421.3,g,63.47,57.0,57.0,False
+OBS00660,2024-12-01,PRD010,TasteKing Tomato Sauce,TasteKing,Pantry Staples,Sauces,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,421.3,g,64.06,57.2,57.2,False
+OBS00661,2025-01-01,PRD010,TasteKing Tomato Sauce,TasteKing,Pantry Staples,Sauces,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,421.3,g,63.42,56.57,56.57,False
+OBS00662,2025-02-01,PRD010,TasteKing Tomato Sauce,TasteKing,Pantry Staples,Sauces,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,421.3,g,66.12,57.54,57.54,False
+OBS00663,2025-03-01,PRD010,TasteKing Tomato Sauce,TasteKing,Pantry Staples,Sauces,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,421.3,g,64.83,57.45,57.45,False
+OBS00664,2025-04-01,PRD010,TasteKing Tomato Sauce,TasteKing,Pantry Staples,Sauces,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,421.3,g,64.62,56.53,56.53,False
+OBS00665,2025-05-01,PRD010,TasteKing Tomato Sauce,TasteKing,Pantry Staples,Sauces,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,421.3,g,64.69,57.53,57.53,False
+OBS00666,2025-06-01,PRD010,TasteKing Tomato Sauce,TasteKing,Pantry Staples,Sauces,STR001,Nandi Fresh Mart,Supermarket,Bengaluru,421.3,g,63.34,57.55,57.55,False
+OBS00667,2024-01-01,PRD010,TasteKing Tomato Sauce,TasteKing,Pantry Staples,Sauces,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,500.0,g,63.27,56.64,56.64,False
+OBS00668,2024-02-01,PRD010,TasteKing Tomato Sauce,TasteKing,Pantry Staples,Sauces,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,500.0,g,62.88,56.52,56.52,False
+OBS00669,2024-03-01,PRD010,TasteKing Tomato Sauce,TasteKing,Pantry Staples,Sauces,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,500.0,g,63.3,56.12,56.12,False
+OBS00670,2024-04-01,PRD010,TasteKing Tomato Sauce,TasteKing,Pantry Staples,Sauces,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,500.0,g,60.15,52.64,52.64,True
+OBS00671,2024-05-01,PRD010,TasteKing Tomato Sauce,TasteKing,Pantry Staples,Sauces,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,500.0,g,56.81,51.53,51.53,True
+OBS00672,2024-06-01,PRD010,TasteKing Tomato Sauce,TasteKing,Pantry Staples,Sauces,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,500.0,g,62.71,55.85,55.85,False
+OBS00673,2024-07-01,PRD010,TasteKing Tomato Sauce,TasteKing,Pantry Staples,Sauces,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,500.0,g,63.21,57.15,57.15,False
+OBS00674,2024-08-01,PRD010,TasteKing Tomato Sauce,TasteKing,Pantry Staples,Sauces,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,500.0,g,63.68,56.47,56.47,False
+OBS00675,2024-09-01,PRD010,TasteKing Tomato Sauce,TasteKing,Pantry Staples,Sauces,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,500.0,g,61.72,55.34,55.34,False
+OBS00676,2024-10-01,PRD010,TasteKing Tomato Sauce,TasteKing,Pantry Staples,Sauces,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,450.42,g,51.85,46.66,46.66,False
+OBS00677,2024-11-01,PRD010,TasteKing Tomato Sauce,TasteKing,Pantry Staples,Sauces,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,450.42,g,52.41,46.26,46.26,False
+OBS00678,2024-12-01,PRD010,TasteKing Tomato Sauce,TasteKing,Pantry Staples,Sauces,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,450.42,g,52.22,46.75,46.75,False
+OBS00679,2025-01-01,PRD010,TasteKing Tomato Sauce,TasteKing,Pantry Staples,Sauces,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,450.42,g,53.3,46.96,46.96,False
+OBS00680,2025-02-01,PRD010,TasteKing Tomato Sauce,TasteKing,Pantry Staples,Sauces,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,450.42,g,51.7,45.5,45.5,False
+OBS00681,2025-03-01,PRD010,TasteKing Tomato Sauce,TasteKing,Pantry Staples,Sauces,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,450.42,g,51.07,45.62,45.62,False
+OBS00682,2025-04-01,PRD010,TasteKing Tomato Sauce,TasteKing,Pantry Staples,Sauces,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,450.42,g,51.85,46.27,46.27,False
+OBS00683,2025-05-01,PRD010,TasteKing Tomato Sauce,TasteKing,Pantry Staples,Sauces,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,450.42,g,52.91,47.14,47.14,False
+OBS00684,2025-06-01,PRD010,TasteKing Tomato Sauce,TasteKing,Pantry Staples,Sauces,STR002,Sunrise Hypermarket,Hypermarket,Mumbai,450.42,g,52.54,46.64,46.64,False
+OBS00685,2024-01-01,PRD010,TasteKing Tomato Sauce,TasteKing,Pantry Staples,Sauces,STR003,ValueZone Retail,Discount,Delhi,500.0,g,63.17,55.14,55.14,False
+OBS00686,2024-02-01,PRD010,TasteKing Tomato Sauce,TasteKing,Pantry Staples,Sauces,STR003,ValueZone Retail,Discount,Delhi,500.0,g,63.12,55.72,55.72,False
+OBS00687,2024-03-01,PRD010,TasteKing Tomato Sauce,TasteKing,Pantry Staples,Sauces,STR003,ValueZone Retail,Discount,Delhi,500.0,g,62.77,55.53,55.53,False
+OBS00688,2024-04-01,PRD010,TasteKing Tomato Sauce,TasteKing,Pantry Staples,Sauces,STR003,ValueZone Retail,Discount,Delhi,500.0,g,62.11,55.72,55.72,False
+OBS00689,2024-05-01,PRD010,TasteKing Tomato Sauce,TasteKing,Pantry Staples,Sauces,STR003,ValueZone Retail,Discount,Delhi,500.0,g,63.0,55.97,55.97,False
+OBS00690,2024-06-01,PRD010,TasteKing Tomato Sauce,TasteKing,Pantry Staples,Sauces,STR003,ValueZone Retail,Discount,Delhi,500.0,g,63.21,56.05,56.05,False
+OBS00691,2024-07-01,PRD010,TasteKing Tomato Sauce,TasteKing,Pantry Staples,Sauces,STR003,ValueZone Retail,Discount,Delhi,500.0,g,62.65,54.67,54.67,False
+OBS00692,2024-08-01,PRD010,TasteKing Tomato Sauce,TasteKing,Pantry Staples,Sauces,STR003,ValueZone Retail,Discount,Delhi,500.0,g,61.41,54.48,54.48,False
+OBS00693,2024-09-01,PRD010,TasteKing Tomato Sauce,TasteKing,Pantry Staples,Sauces,STR003,ValueZone Retail,Discount,Delhi,500.0,g,62.78,55.6,55.6,False
+OBS00694,2024-10-01,PRD010,TasteKing Tomato Sauce,TasteKing,Pantry Staples,Sauces,STR003,ValueZone Retail,Discount,Delhi,455.99,g,63.78,55.76,55.76,False
+OBS00695,2024-11-01,PRD010,TasteKing Tomato Sauce,TasteKing,Pantry Staples,Sauces,STR003,ValueZone Retail,Discount,Delhi,455.99,g,52.32,47.44,47.44,True
+OBS00696,2024-12-01,PRD010,TasteKing Tomato Sauce,TasteKing,Pantry Staples,Sauces,STR003,ValueZone Retail,Discount,Delhi,455.99,g,60.66,54.78,54.78,False
+OBS00697,2025-01-01,PRD010,TasteKing Tomato Sauce,TasteKing,Pantry Staples,Sauces,STR003,ValueZone Retail,Discount,Delhi,455.99,g,60.73,54.32,54.32,False
+OBS00698,2025-02-01,PRD010,TasteKing Tomato Sauce,TasteKing,Pantry Staples,Sauces,STR003,ValueZone Retail,Discount,Delhi,455.99,g,61.33,55.19,55.19,False
+OBS00699,2025-03-01,PRD010,TasteKing Tomato Sauce,TasteKing,Pantry Staples,Sauces,STR003,ValueZone Retail,Discount,Delhi,455.99,g,63.12,55.62,55.62,False
+OBS00700,2025-04-01,PRD010,TasteKing Tomato Sauce,TasteKing,Pantry Staples,Sauces,STR003,ValueZone Retail,Discount,Delhi,455.99,g,56.13,49.49,49.49,True
+OBS00701,2025-05-01,PRD010,TasteKing Tomato Sauce,TasteKing,Pantry Staples,Sauces,STR003,ValueZone Retail,Discount,Delhi,455.99,g,59.51,52.06,52.06,True
+OBS00702,2025-06-01,PRD010,TasteKing Tomato Sauce,TasteKing,Pantry Staples,Sauces,STR003,ValueZone Retail,Discount,Delhi,455.99,g,61.7,55.17,55.17,False
+OBS00703,2024-01-01,PRD010,TasteKing Tomato Sauce,TasteKing,Pantry Staples,Sauces,STR004,FreshChoice Store,Supermarket,Pune,500.0,g,61.53,55.48,55.48,False
+OBS00704,2024-02-01,PRD010,TasteKing Tomato Sauce,TasteKing,Pantry Staples,Sauces,STR004,FreshChoice Store,Supermarket,Pune,500.0,g,62.28,55.66,55.66,False
+OBS00705,2024-03-01,PRD010,TasteKing Tomato Sauce,TasteKing,Pantry Staples,Sauces,STR004,FreshChoice Store,Supermarket,Pune,500.0,g,61.31,55.1,55.1,False
+OBS00706,2024-04-01,PRD010,TasteKing Tomato Sauce,TasteKing,Pantry Staples,Sauces,STR004,FreshChoice Store,Supermarket,Pune,500.0,g,61.26,54.88,54.88,False
+OBS00707,2024-05-01,PRD010,TasteKing Tomato Sauce,TasteKing,Pantry Staples,Sauces,STR004,FreshChoice Store,Supermarket,Pune,500.0,g,61.02,54.26,54.26,False
+OBS00708,2024-06-01,PRD010,TasteKing Tomato Sauce,TasteKing,Pantry Staples,Sauces,STR004,FreshChoice Store,Supermarket,Pune,500.0,g,61.57,55.42,55.42,False
+OBS00709,2024-07-01,PRD010,TasteKing Tomato Sauce,TasteKing,Pantry Staples,Sauces,STR004,FreshChoice Store,Supermarket,Pune,500.0,g,54.27,49.13,49.13,True
+OBS00710,2024-08-01,PRD010,TasteKing Tomato Sauce,TasteKing,Pantry Staples,Sauces,STR004,FreshChoice Store,Supermarket,Pune,500.0,g,60.7,54.64,54.64,False
+OBS00711,2024-09-01,PRD010,TasteKing Tomato Sauce,TasteKing,Pantry Staples,Sauces,STR004,FreshChoice Store,Supermarket,Pune,500.0,g,64.13,55.81,55.81,False
+OBS00712,2024-10-01,PRD010,TasteKing Tomato Sauce,TasteKing,Pantry Staples,Sauces,STR004,FreshChoice Store,Supermarket,Pune,425.44,g,54.87,47.8,47.8,False
+OBS00713,2024-11-01,PRD010,TasteKing Tomato Sauce,TasteKing,Pantry Staples,Sauces,STR004,FreshChoice Store,Supermarket,Pune,425.44,g,54.01,48.25,48.25,False
+OBS00714,2024-12-01,PRD010,TasteKing Tomato Sauce,TasteKing,Pantry Staples,Sauces,STR004,FreshChoice Store,Supermarket,Pune,425.44,g,53.68,47.98,47.98,False
+OBS00715,2025-01-01,PRD010,TasteKing Tomato Sauce,TasteKing,Pantry Staples,Sauces,STR004,FreshChoice Store,Supermarket,Pune,425.44,g,53.8,48.48,48.48,False
+OBS00716,2025-02-01,PRD010,TasteKing Tomato Sauce,TasteKing,Pantry Staples,Sauces,STR004,FreshChoice Store,Supermarket,Pune,425.44,g,54.01,47.93,47.93,False
+OBS00717,2025-03-01,PRD010,TasteKing Tomato Sauce,TasteKing,Pantry Staples,Sauces,STR004,FreshChoice Store,Supermarket,Pune,425.44,g,48.28,43.06,43.06,True
+OBS00718,2025-04-01,PRD010,TasteKing Tomato Sauce,TasteKing,Pantry Staples,Sauces,STR004,FreshChoice Store,Supermarket,Pune,425.44,g,53.68,47.14,47.14,False
+OBS00719,2025-05-01,PRD010,TasteKing Tomato Sauce,TasteKing,Pantry Staples,Sauces,STR004,FreshChoice Store,Supermarket,Pune,425.44,g,54.11,48.18,48.18,False
+OBS00720,2025-06-01,PRD010,TasteKing Tomato Sauce,TasteKing,Pantry Staples,Sauces,STR004,FreshChoice Store,Supermarket,Pune,425.44,g,53.66,47.58,47.58,False

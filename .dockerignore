@@ -1,0 +1,62 @@
+# ── PackTruth .dockerignore ────────────────────────────────────────────────────
+# Files and directories excluded from the Docker build context.
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+
+# Test artifacts (not needed in production image)
+packtruth/tests/
+pytest.ini
+.pytest_cache/
+.coverage
+htmlcov/
+test_results.md
+part3_test_results.md
+part4_test_results.md
+part5_test_results.md
+
+# Version control
+.git/
+.gitignore
+.gitattributes
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Environment files (secrets must not enter the image)
+.env
+.env.*
+!.env.example
+
+# Documentation (saves image size; mount separately if needed)
+*.md
+!README.md
+
+# Database (volumes should be used in production)
+packtruth/data/*.db
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Temporary files
+tmp/
+*.tmp
+*.bak
+*.log
